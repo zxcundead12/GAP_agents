@@ -15,3 +15,15 @@ outputs/
 *.gap
 *.GAP
 *.out
+
+# Local tooling, credentials, recordings and supplied legacy wrappers.
+tmp/
+.pytest_cache/
+*.sqlite3
+*.lic
+*.LIC
+*.mp4
+*.mkv
+*.webm
+gap_integration/open_server.py
+gap_integration/PetexOpenServer.py

@@ -1,0 +1,20 @@
+{
+  "captured_date": "2026-12-03",
+  "sanitized": true,
+  "source_execution": "real LLM -> explicit user approval -> MCP stdio -> HTTP -> GAP",
+  "changed_fields": [
+    "live API host replaced",
+    "local workspace paths replaced",
+    "evidence paths and digests updated"
+  ],
+  "numerical_results_changed": false,
+  "model_rerun_for_publication": false,
+  "omitted": [
+    "API and LLM credentials",
+    "active session identifiers",
+    "approval databases",
+    "source PDFs",
+    "license files",
+    "recorded video"
+  ]
+}

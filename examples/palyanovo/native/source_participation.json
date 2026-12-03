@@ -1,0 +1,73 @@
+{
+  "by_source": {
+    "Well 1": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 0
+    },
+    "Well 2": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 0
+    },
+    "PAL_K_416": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 0
+    },
+    "PAL_K_418": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 0
+    },
+    "PAL_K_417": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 0
+    },
+    "PAL_K_420": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 0
+    },
+    "PAL_R_581": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 0
+    },
+    "PAL_R_579": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 0
+    },
+    "PAL_R_27": {
+      "ISDISABLED": 0,
+      "ISMASKED": 0,
+      "MASKFLAG": 48
+    }
+  },
+  "R581_observation": "Included, unmasked, Qoil=Qwat=Qgas=0 at the adopted IPR/VLP inputs; cause not established",
+  "R581_raw_native_diagnostics": [
+    {
+      "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Pres",
+      "value": "233.527998728"
+    },
+    {
+      "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].FBHP",
+      "value": "4000.000000000"
+    },
+    {
+      "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Flags.IsUnstable",
+      "value": "264"
+    },
+    {
+      "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Flags.IsChokedByOptimiser",
+      "value": "264"
+    }
+  ],
+  "flag_interpretation": "Flags.* reads returned 264 rather than documented Boolean values; not decoded or used to assert a cause",
+  "evidence": [
+    "evidence/20261203_194013_7b63d093.json",
+    "evidence/20261203_194125_65a6054c.json"
+  ]
+}

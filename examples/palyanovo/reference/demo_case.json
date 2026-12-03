@@ -1,0 +1,661 @@
+{
+  "artifact_format": "palyanovo-educational-calculation-case/1.0",
+  "case_id": "palyanovo_demo_v1",
+  "decision_basis": "User delegated choice of educational boundaries, valve states and unprovided parameters.",
+  "field_data_validated": false,
+  "teacher_approval_claimed": false,
+  "native_GAP_execution_performed": false,
+  "native_GAP_model_modified_by_this_package": false,
+  "adopted_for_educational_case": true,
+  "source_pdf": "<local-schematic.pdf>",
+  "source_sha256": "2559831e5bec89c07948adec5bb54958a4068a3c87989333ff0305f0b2fe8025",
+  "topology_source": "Expected logical reference graph; independently read native connections are captured separately in ../native/export.json",
+  "correction_to_previous_interpretation": "Уточнение по увеличенному фрагменту: №16 относится к боковому входу S05 в УЗ№7, а на продолжении к УЗ№6 стоит открытый №16а. Закрытие №16 отсекает К-416, Р-581 и К-418 в укрупнённой топологии; оно не перекрывает всю магистраль S13.",
+  "boundaries": {
+    "outlet": {
+      "name": "PAL_Uz_3_in",
+      "pressure_bar_abs": 8.0,
+      "pressure_bar_gauge_at_1atm": 6.98675,
+      "native_current_type": "JOINT_in_reference_graph",
+      "native_target_type": "JOINT_plus_SEP_via_equipment_connector",
+      "native_change_plan": "Retain the outlet JOINT and connect PAL_OUT_SEP through a zero-loss equipment connector; retain the physical S15 pipe.",
+      "provenance": "author_assumption_not_measured_facility_pressure"
+    },
+    "external_inlet_Uz30": {
+      "name": "PAL_Uz_30_boundary",
+      "base_liquid_m3_d": 0,
+      "interpretation": "explicit educational isolation of the adjacent collector, not an inference of zero field flow",
+      "sensitivity_liquid_m3_d": 200
+    },
+    "other_external_ports": [
+      {
+        "location": "Uz_6",
+        "educational_state": "isolated",
+        "base_liquid_m3_d": 0,
+        "provenance": "author_scenario_cut_not_field_fact"
+      },
+      {
+        "location": "Uz_4",
+        "educational_state": "isolated",
+        "base_liquid_m3_d": 0,
+        "provenance": "author_scenario_cut_not_field_fact"
+      }
+    ]
+  },
+  "pipes": [
+    {
+      "name": "PAL_S01",
+      "from": "PAL_K_416",
+      "to": "PAL_Uz_10",
+      "length_m": 183,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-416 - УЗ№9; распределение подтвердить."
+    },
+    {
+      "name": "PAL_S02",
+      "from": "PAL_R_581",
+      "to": "PAL_Uz_10",
+      "length_m": 300,
+      "outer_diameter_mm": 73,
+      "wall_thickness_mm": 5.5,
+      "inner_diameter_mm": 62.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "НКТ; подпись Р-581 - УЗ№10."
+    },
+    {
+      "name": "PAL_S03",
+      "from": "PAL_Uz_10",
+      "to": "PAL_Uz_9",
+      "length_m": 1167,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-416 - УЗ№9; 183 + 1167 = 1350 м."
+    },
+    {
+      "name": "PAL_S04",
+      "from": "PAL_K_418",
+      "to": "PAL_Uz_9",
+      "length_m": 256,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 9,
+      "inner_diameter_mm": 96,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-418 - УЗ№7; распределение подтвердить."
+    },
+    {
+      "name": "PAL_S05",
+      "from": "PAL_Uz_9",
+      "to": "PAL_Uz_7",
+      "length_m": 1874,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 9,
+      "inner_diameter_mm": 96,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-418 - УЗ№7; 256 + 1874 = 2130 м."
+    },
+    {
+      "name": "PAL_S06",
+      "from": "PAL_K_417",
+      "to": "PAL_Uz_8",
+      "length_m": 709,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-417 - УЗ№7; распределение подтвердить."
+    },
+    {
+      "name": "PAL_S07",
+      "from": "PAL_Uz_8",
+      "to": "PAL_Uz_11",
+      "length_m": 2023,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Суммарная трасса К-417 - УЗ№7: 709 + 2023 + 448 = 3180 м."
+    },
+    {
+      "name": "PAL_S08a",
+      "from": "PAL_R_579",
+      "to": "PAL_Uz_11_1",
+      "length_m": 300.0,
+      "outer_diameter_mm": 73,
+      "wall_thickness_mm": 5.5,
+      "inner_diameter_mm": 62.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "assumed_split_of_source_total_350m",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Трасса проходит через УЗ№11.1; 350 м - общая длина, не длина каждого отрезка."
+    },
+    {
+      "name": "PAL_S08b",
+      "from": "PAL_Uz_11_1",
+      "to": "PAL_Uz_11",
+      "length_m": 50.0,
+      "outer_diameter_mm": 73,
+      "wall_thickness_mm": 5.5,
+      "inner_diameter_mm": 62.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "assumed_split_of_source_total_350m",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Трасса проходит через УЗ№11.1; 350 м - общая длина, не длина каждого отрезка."
+    },
+    {
+      "name": "PAL_S09",
+      "from": "PAL_Uz_11",
+      "to": "PAL_Uz_7",
+      "length_m": 448,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-417 - УЗ№7; распределение подтвердить."
+    },
+    {
+      "name": "PAL_S10",
+      "from": "PAL_K_420",
+      "to": "PAL_Uz_7",
+      "length_m": 230,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 98,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Подписи 2007/2022 гг. не считать двумя трубами; состояние уточнить."
+    },
+    {
+      "name": "PAL_S11",
+      "from": "PAL_R_27",
+      "to": "PAL_Uz_31",
+      "length_m": 83,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 98,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Подпись Р-27 - УЗ№31."
+    },
+    {
+      "name": "PAL_S12",
+      "from": "PAL_Uz_31",
+      "to": "PAL_Uz_8",
+      "length_m": 500,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 98,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Подпись УЗ№31 - УЗ№8."
+    },
+    {
+      "name": "PAL_S13",
+      "from": "PAL_Uz_7",
+      "to": "PAL_Uz_6",
+      "length_m": 174,
+      "outer_diameter_mm": 219,
+      "wall_thickness_mm": 8.0,
+      "inner_diameter_mm": 203.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "author_assumption",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина на подписи участка не установлена."
+    },
+    {
+      "name": "PAL_S14",
+      "from": "PAL_Uz_6",
+      "to": "PAL_Uz_4",
+      "length_m": 219,
+      "outer_diameter_mm": 219,
+      "wall_thickness_mm": 8.0,
+      "inner_diameter_mm": 203.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "author_assumption",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина на подписи участка не установлена."
+    },
+    {
+      "name": "PAL_S15",
+      "from": "PAL_Uz_4",
+      "to": "PAL_Uz_3_in",
+      "length_m": 1707,
+      "outer_diameter_mm": 219,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 203,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Подпись УЗ№4 - УЗ№3; граница на входном порту УЗ№3."
+    },
+    {
+      "name": "PAL_S16",
+      "from": "PAL_Uz_30_boundary",
+      "to": "PAL_Uz_8",
+      "length_m": 2100,
+      "outer_diameter_mm": 219,
+      "wall_thickness_mm": 8.0,
+      "inner_diameter_mm": 203.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "author_assumption",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Смежный коллектор от УЗ№30; внешний граничный порт, не нулевой источник."
+    }
+  ],
+  "sources": [
+    {
+      "name": "PAL_K_416",
+      "nominal_liquid_m3_d": 400,
+      "water_cut_percent": 60,
+      "provenance": "author_assumption_not_field_measurement",
+      "allow_shut_in_if_isolated": true,
+      "boundary_mode": "surface_rate_for_reference_model",
+      "optional_equivalent_surface_IPR": {
+        "effective_pressure_bar_abs": 25.0,
+        "effective_temperature_C": 35.0,
+        "PI_liquid_m3_d_per_bar": 71.59187074990564,
+        "calibration_pressure_bar_abs_from_reference": 19.412773464220066,
+        "meaning": "synthetic surface deliverability with zero-depth/zero-loss VLP; NOT geological reservoir parameters",
+        "native_application": "requires verified boundary semantics, VLP and model units; not applied by this package"
+      }
+    },
+    {
+      "name": "PAL_K_417",
+      "nominal_liquid_m3_d": 500,
+      "water_cut_percent": 50,
+      "provenance": "author_assumption_not_field_measurement",
+      "allow_shut_in_if_isolated": true,
+      "boundary_mode": "surface_rate_for_reference_model",
+      "optional_equivalent_surface_IPR": {
+        "effective_pressure_bar_abs": 25.0,
+        "effective_temperature_C": 35.0,
+        "PI_liquid_m3_d_per_bar": 36.47906088358244,
+        "calibration_pressure_bar_abs_from_reference": 11.293506798443183,
+        "meaning": "synthetic surface deliverability with zero-depth/zero-loss VLP; NOT geological reservoir parameters",
+        "native_application": "requires verified boundary semantics, VLP and model units; not applied by this package"
+      }
+    },
+    {
+      "name": "PAL_K_418",
+      "nominal_liquid_m3_d": 300,
+      "water_cut_percent": 65,
+      "provenance": "author_assumption_not_field_measurement",
+      "allow_shut_in_if_isolated": true,
+      "boundary_mode": "surface_rate_for_reference_model",
+      "optional_equivalent_surface_IPR": {
+        "effective_pressure_bar_abs": 25.0,
+        "effective_temperature_C": 35.0,
+        "PI_liquid_m3_d_per_bar": 52.30903511618716,
+        "calibration_pressure_bar_abs_from_reference": 19.264853111252204,
+        "meaning": "synthetic surface deliverability with zero-depth/zero-loss VLP; NOT geological reservoir parameters",
+        "native_application": "requires verified boundary semantics, VLP and model units; not applied by this package"
+      }
+    },
+    {
+      "name": "PAL_K_420",
+      "nominal_liquid_m3_d": 350,
+      "water_cut_percent": 55,
+      "provenance": "author_assumption_not_field_measurement",
+      "allow_shut_in_if_isolated": true,
+      "boundary_mode": "surface_rate_for_reference_model",
+      "optional_equivalent_surface_IPR": {
+        "effective_pressure_bar_abs": 25.0,
+        "effective_temperature_C": 35.0,
+        "PI_liquid_m3_d_per_bar": 23.381271094601427,
+        "calibration_pressure_bar_abs_from_reference": 10.030753949009531,
+        "meaning": "synthetic surface deliverability with zero-depth/zero-loss VLP; NOT geological reservoir parameters",
+        "native_application": "requires verified boundary semantics, VLP and model units; not applied by this package"
+      }
+    },
+    {
+      "name": "PAL_R_581",
+      "nominal_liquid_m3_d": 50,
+      "water_cut_percent": 20,
+      "provenance": "author_assumption_not_field_measurement",
+      "allow_shut_in_if_isolated": true,
+      "boundary_mode": "surface_rate_for_reference_model",
+      "optional_equivalent_surface_IPR": {
+        "effective_pressure_bar_abs": 25.0,
+        "effective_temperature_C": 35.0,
+        "PI_liquid_m3_d_per_bar": 9.096517720789835,
+        "calibration_pressure_bar_abs_from_reference": 19.50339112892328,
+        "meaning": "synthetic surface deliverability with zero-depth/zero-loss VLP; NOT geological reservoir parameters",
+        "native_application": "requires verified boundary semantics, VLP and model units; not applied by this package"
+      }
+    },
+    {
+      "name": "PAL_R_579",
+      "nominal_liquid_m3_d": 60,
+      "water_cut_percent": 25,
+      "provenance": "author_assumption_not_field_measurement",
+      "allow_shut_in_if_isolated": true,
+      "boundary_mode": "surface_rate_for_reference_model",
+      "optional_equivalent_surface_IPR": {
+        "effective_pressure_bar_abs": 25.0,
+        "effective_temperature_C": 35.0,
+        "PI_liquid_m3_d_per_bar": 4.063045704655087,
+        "calibration_pressure_bar_abs_from_reference": 10.232752875199711,
+        "meaning": "synthetic surface deliverability with zero-depth/zero-loss VLP; NOT geological reservoir parameters",
+        "native_application": "requires verified boundary semantics, VLP and model units; not applied by this package"
+      }
+    },
+    {
+      "name": "PAL_R_27",
+      "nominal_liquid_m3_d": 40,
+      "water_cut_percent": 30,
+      "provenance": "author_assumption_not_field_measurement",
+      "allow_shut_in_if_isolated": true,
+      "boundary_mode": "surface_rate_for_reference_model",
+      "optional_equivalent_surface_IPR": {
+        "effective_pressure_bar_abs": 25.0,
+        "effective_temperature_C": 35.0,
+        "PI_liquid_m3_d_per_bar": 2.912817258311253,
+        "calibration_pressure_bar_abs_from_reference": 11.267590290511198,
+        "meaning": "synthetic surface deliverability with zero-depth/zero-loss VLP; NOT geological reservoir parameters",
+        "native_application": "requires verified boundary semantics, VLP and model units; not applied by this package"
+      }
+    }
+  ],
+  "valves": [
+    {
+      "id": "V10_1",
+      "label": "№10/1",
+      "pipe": "PAL_S02",
+      "scheme_observed_state": "open",
+      "demo_state": "open",
+      "open_K_equivalent": 0.2,
+      "K_provenance": "author_assumption_referenced_to_pipe_velocity",
+      "representation": "logical_isolation_and_lumped_loss_on_existing_pipe",
+      "physical_pipe_retained_when_closed": true,
+      "native_GAP_representation_created": false,
+      "mapping_status": "author_interpretation_for_educational_case"
+    },
+    {
+      "id": "V21",
+      "label": "№21",
+      "pipe": "PAL_S06",
+      "scheme_observed_state": "open",
+      "demo_state": "open",
+      "open_K_equivalent": 0.2,
+      "K_provenance": "author_assumption_referenced_to_pipe_velocity",
+      "representation": "logical_isolation_and_lumped_loss_on_existing_pipe",
+      "physical_pipe_retained_when_closed": true,
+      "native_GAP_representation_created": false,
+      "mapping_status": "author_interpretation_for_educational_case"
+    },
+    {
+      "id": "V22_1",
+      "label": "№22/1",
+      "pipe": "PAL_S11",
+      "scheme_observed_state": "closed",
+      "demo_state": "closed",
+      "open_K_equivalent": 0.2,
+      "K_provenance": "author_assumption_referenced_to_pipe_velocity",
+      "representation": "logical_isolation_and_lumped_loss_on_existing_pipe",
+      "physical_pipe_retained_when_closed": true,
+      "native_GAP_representation_created": false,
+      "mapping_status": "author_interpretation_for_educational_case"
+    },
+    {
+      "id": "V16",
+      "label": "№16",
+      "pipe": "PAL_S05",
+      "scheme_observed_state": "closed",
+      "demo_state": "open",
+      "open_K_equivalent": 0.2,
+      "K_provenance": "author_assumption_referenced_to_pipe_velocity",
+      "representation": "logical_isolation_and_lumped_loss_on_existing_pipe",
+      "physical_pipe_retained_when_closed": true,
+      "native_GAP_representation_created": false,
+      "mapping_status": "author_interpretation_for_educational_case"
+    },
+    {
+      "id": "V16a",
+      "label": "№16а",
+      "pipe": "PAL_S13",
+      "scheme_observed_state": "open",
+      "demo_state": "open",
+      "open_K_equivalent": 0.2,
+      "K_provenance": "author_assumption_referenced_to_pipe_velocity",
+      "representation": "logical_isolation_and_lumped_loss_on_existing_pipe",
+      "physical_pipe_retained_when_closed": true,
+      "native_GAP_representation_created": false,
+      "mapping_status": "author_interpretation_for_educational_case"
+    }
+  ],
+  "all_other_passage_valves": "assumed_open_in_educational_operating_case_not_a_complete_reconstruction_of_2025_states",
+  "drains_and_out_of_scope_connections": "assumed_isolated",
+  "crossing_S03_S16": {
+    "physical_connection": false,
+    "basis": "bridge symbol; adopted drawing interpretation"
+  },
+  "fluid_design_seeds": {
+    "provenance": "author_assumptions_not_Palyanovo_PVT_measurements",
+    "oil_specific_gravity_60F": 0.85,
+    "oil_API": 34.970588235294116,
+    "gas_specific_gravity_air": 0.75,
+    "water_specific_gravity": 1.02,
+    "producing_GOR_Sm3_per_Sm3_oil": 40.0,
+    "dead_oil_viscosity_points": [
+      {
+        "temperature_C": 20,
+        "viscosity_mPa_s": 10
+      },
+      {
+        "temperature_C": 50,
+        "viscosity_mPa_s": 4
+      }
+    ],
+    "GAP_black_oil_setup": "design seeds only; complete and verify the actual PVT model, gas liberation and correlation settings in GAP before a native calculation"
+  },
+  "reference_model": {
+    "name": "homogeneous_isothermal_frozen_phase_screening",
+    "pressure_unit": "bar_absolute",
+    "standard_rate_conditions": {
+      "temperature_C": 15,
+      "pressure_bar_abs": 1.01325
+    },
+    "fluid": {
+      "temperature_K": 308.15,
+      "standard_temperature_K": 288.15,
+      "standard_pressure_Pa": 101325.0,
+      "oil_density_kg_m3": 850.0,
+      "water_density_kg_m3": 1020.0,
+      "gas_density_standard_kg_m3": 0.9187500000000001,
+      "gas_Z": 0.95,
+      "effective_viscosity_mPa_s": 10.0
+    },
+    "assumptions": [
+      "All produced gas treated as free; no dissolution, no slip, no acceleration.",
+      "Oil and water volume factors equal to 1; liquid thermal expansion ignored.",
+      "Constant effective mixture viscosity is a separate screening closure, not a PVT viscosity fit.",
+      "Horizontal isothermal pipes; no heat balance or terrain reconstruction.",
+      "Darcy friction, Colebrook iteration in turbulent regime; declared interpolation for Re 2000-4000.",
+      "Nominal sources isolated by a closed valve are shut in, not forced into a disconnected steady-state component.",
+      "Only five explicit equivalent valves; other route valves idealized as open and drains isolated."
+    ],
+    "acceptance_scope": "mass balance, graph isolation, dimensional and numerical screening; no claim of GAP or field validation"
+  },
+  "native_application": {
+    "currently_executable_with_documented_HTTP_API": false,
+    "requirements": [
+      "Verify native model units before sending numeric values.",
+      "Configure pipe profiles and geometry through an extended API or GAP UI.",
+      "Represent the five equivalent valves using verified native operations; closing retains physical connections.",
+      "Configure PVT and equivalent source boundary/VLP semantics; setting IPR fields alone is insufficient.",
+      "Configure the outlet pressure boundary and preserve S15.",
+      "Read actual connections and parameter values back, then calculate and assess results."
+    ],
+    "available_IPR_fields": [
+      "ResPres",
+      "ResTemp",
+      "PI",
+      "GOR",
+      "WaterCut"
+    ]
+  },
+  "references": [
+    {
+      "title": "Original Palyanovo drawing and README supplied by user",
+      "path": "D:\\ИД_для_построения_моделей (1) (1)\\GAP\\Тех.схема НСС, НН Пальяновского мр 2025.pdf",
+      "role": "geometry, labels, selected valve symbols"
+    },
+    {
+      "title": "Hydraulic Institute: pipe friction and clean steel roughness",
+      "url": "https://datatool.pumps.org/fluid-flow-iii/general",
+      "role": "Darcy/Colebrook/Re; clean steel about 0.0457 mm. Adopted 0.10 mm is the author's assumption, not measured aging."
+    },
+    {
+      "title": "Hydraulic Institute: minor losses",
+      "url": "https://datatool.pumps.org/fluid-flow-iii/fr-loss-water",
+      "role": "K-based local loss framework; adopted K=0.2 is an educational equivalent, not a valve datasheet."
+    },
+    {
+      "title": "Petroleum Experts GAP",
+      "url": "https://www.petex.com/products/integrated-production-modelling-suite/gap/",
+      "role": "native multiphase network model differs from the offline screening approximation"
+    }
+  ]
+}

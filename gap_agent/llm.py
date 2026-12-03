@@ -12,7 +12,15 @@ from .contracts import TASK_SCHEMA
 SYSTEM = '''You translate a user's engineering request into a JSON task for GAP.
 Allowed intents: inspect (read environment), validate (check manifest), report (engineering report),
 compare (compare an existing normalized export), build (transfer approved manifest), smoke (two
-test nodes and a pipe), export (read saved model), unsupported (anything else).
+test nodes and a pipe), export (read saved model), solve (calculate the existing teacher GAP
+model and read Qoil at the output separator selected in local settings), unsupported (anything else).
+When context gap_backend=http, inspect checks the remote /health endpoint; solve is available.
+For HTTP solve, context remote_result_separator identifies the configured output, default Sep1
+if absent. A request to calculate the existing model at that configured output is a valid solve;
+do not ask the user to select it again. A request for a different output needs clarification.
+The agent's current HTTP tools cannot create nodes/pipes, export topology, change pressure,
+or select arbitrary models/tags, even when the server API has additional operations. Such
+remote requests are unsupported. Never reinterpret them as solve. Do not generate any tags.
 Only extract intent and paths explicitly requested. Use null for unspecified optional paths.
 Never generate engineering parameters, OpenServer commands, shell commands, confirmations,
 reviewer identities or approval IDs. Missing/ambiguous essential input goes in clarifications.
@@ -58,7 +66,7 @@ class CompatibleLLM:
             raise LLMError('LLM_NOT_CONFIGURED', 'Некорректное имя переменной ключа API')
         if model is not None and (not isinstance(model, str) or not model.strip() or len(model) > 256):
             raise LLMError('LLM_NOT_CONFIGURED', 'Некорректное имя модели LLM')
-        key = os.environ.get(key_name, '')
+        key = os.environ.get('GAP_LLM_API_KEY') or os.environ.get(key_name, '')
         if any(c in key for c in ('\0', '\r', '\n')):
             raise LLMError('LLM_NOT_CONFIGURED', 'Некорректный формат локального ключа API')
         try:
@@ -81,7 +89,7 @@ class CompatibleLLM:
         timeout = cfg.get('timeout_seconds', 30)
         if isinstance(timeout, bool) or not isinstance(timeout, (int, float)) or not 1 <= timeout <= 60:
             raise LLMError('LLM_NOT_CONFIGURED', 'Таймаут LLM должен быть от 1 до 60 секунд')
-        mode = cfg.get('response_format', 'json_schema')
+        mode = os.environ.get('GAP_LLM_RESPONSE_FORMAT', cfg.get('response_format', 'json_schema'))
         if mode not in ('json_schema', 'json_object'):
             raise LLMError('LLM_NOT_CONFIGURED', 'Неизвестный response_format')
         messages = [

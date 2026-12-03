@@ -2,7 +2,7 @@
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
-OPERATIONS = ('inspect', 'validate', 'report', 'compare', 'build', 'smoke', 'export', 'unsupported')
+OPERATIONS = ('inspect', 'validate', 'report', 'compare', 'build', 'smoke', 'export', 'solve', 'unsupported')
 PATH_FIELDS = ('manifest_path', 'mapping_path', 'export_path', 'model_path', 'tolerances_path')
 TASK_SCHEMA = {
     'type': 'object', 'additionalProperties': False,
@@ -65,6 +65,8 @@ class AgentTask:
         required = {'compare': ('export_path',), 'export': ('model_path',)}.get(value['operation'], ())
         if not questions and any(value[key] is None for key in required):
             raise ValueError('Missing operation input')
+        if value['operation'] == 'solve' and any(value[key] is not None for key in PATH_FIELDS):
+            raise ValueError('Remote solve uses only the existing tutorial model; paths are forbidden')
         return cls(**value)
 
     def to_dict(self):

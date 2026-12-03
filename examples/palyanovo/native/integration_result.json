@@ -1,0 +1,19 @@
+{
+  "assessment_status": "NOT_ASSESSED",
+  "execution_status": "SUCCESS",
+  "idempotent_reuse": false,
+  "job_ids": [
+    "b8f6cf6620f3876a7c7e6a36f91d23a2",
+    "8e2d2df4287725fc0464418de95a5cde",
+    "6971ff146d4d79b4f2b5d564ef37f6d3"
+  ],
+  "message": "Расчёт GAP выполнен, Qoil прочитан.",
+  "plan_id": "run_78154cce869e43b3985abf97cb60fb2e",
+  "qoil": "5678.199116370",
+  "qoil_tag": "GAP.MOD[0].SEP[{PAL_OUT_SEP}].SOLVERRESULTS[0].Qoil",
+  "result_path": "<workspace>\\outputs\\remote_gap\\run_78154cce869e43b3985abf97cb60fb2e\\remote_result.json",
+  "separator": "PAL_OUT_SEP",
+  "trace_id": "46c60b20a4f04f0c9975cb0dc3dd2e90",
+  "units": null,
+  "warnings": []
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "run_id": "run_89cb74c3dee1433faf3e7e0a276770ff",
+  "trace_id": "run_89cb74c3dee1433faf3e7e0a276770ff",
+  "execution_status": "SUCCESS",
+  "assessment_status": "NOT_ASSESSED",
+  "message": "Расчёт GAP выполнен, Qoil прочитан.",
+  "task": {
+    "case_id": null,
+    "clarifications": [],
+    "export_path": null,
+    "manifest_path": null,
+    "mapping_path": null,
+    "model_path": null,
+    "operation": "solve",
+    "tolerances_path": null
+  },
+  "plan": null,
+  "artifacts": {
+    "integration_result": "integration_result.json"
+  },
+  "issues": [],
+  "llm": {
+    "called": true,
+    "elapsed_seconds": 2.609,
+    "endpoint": "https://routerai.ru/api/v1",
+    "evidence": "real",
+    "model": "deepseek/deepseek-v4-pro-0813",
+    "request_sha256": "15fa3e0d1d683682f382c707ec550523ff87415bff2aa527ccaeaf78607938cc",
+    "response_id": "rai-1796315575-kCsZGfi5iStjoei3vsiK",
+    "usage": {
+      "completion_tokens": 321,
+      "completion_tokens_details": {
+        "reasoning_tokens": 277
+      },
+      "cost": 0.113024273730368,
+      "prompt_tokens": 665,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "total_tokens": 986
+    }
+  }
+}

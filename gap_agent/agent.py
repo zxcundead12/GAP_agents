@@ -1,5 +1,6 @@
 """One user request -> live LLM -> typed intent -> MCP/local checks -> AgentResult."""
 import hashlib
+import os
 from pathlib import Path
 import re
 import uuid
@@ -19,6 +20,8 @@ class EngineeringAgent:
         config_path = self.root / 'data/agent_config.json'
         self.configuration_invalid = False
         try:
+            from .settings import load_env
+            load_env(self.root)
             config = read_json(config_path) if config_path.is_file() else {}
             if not isinstance(config, dict) or not isinstance(config.get('llm', {}), dict):
                 raise ValueError('Invalid agent configuration')
@@ -61,7 +64,12 @@ class EngineeringAgent:
             candidate = value.get('case_id')
             if isinstance(candidate, str) and re.fullmatch(r'[\w.-]{1,128}', candidate):
                 case = candidate
-        return {'default_manifest_path': 'data/candidate_manifest.json', 'default_case_id': case}
+        context = {'default_manifest_path': 'data/candidate_manifest.json', 'default_case_id': case,
+                   'gap_backend': os.environ.get('GAP_BACKEND', 'local')}
+        if context['gap_backend'] == 'http':
+            separator = os.environ.get('GAP_REMOTE_SEPARATOR', 'Sep1').strip()
+            context['remote_result_separator'] = separator if re.fullmatch(r'[A-Za-z][A-Za-z0-9_]{0,31}', separator) else None
+        return context
 
     def request(self, text):
         run_id = 'run_' + uuid.uuid4().hex
@@ -113,10 +121,20 @@ class EngineeringAgent:
 
     def dispatch(self, run_id, task):
         operation = task.operation
+        remote = os.environ.get('GAP_BACKEND', 'local') == 'http'
+        if (remote and operation in ('build', 'smoke', 'export')) or (not remote and operation == 'solve'):
+            return self.result(run_id, 'OUT_OF_SCOPE',
+                               'HTTP-режим поддерживает расчёт существующей учебной модели (solve) и проверку API (inspect). '
+                               'Автоматическое построение и экспорт через расширенные HTTP-операции ещё не подключены к агенту.', task=task.to_dict())
+        if operation == 'solve':
+            prepared = self.call(run_id, 'gap_remote_prepare_solve', {})
+            if prepared.get('execution_status') != 'SUCCESS':
+                return self.result(run_id, prepared.get('execution_status'), prepared.get('message', 'План не подготовлен'), task=task.to_dict())
+            return self.save_prepared_plan(run_id, task, {}, prepared)
         if operation == 'inspect':
-            response = self.call(run_id, 'gap_environment', {})
+            response = self.call(run_id, 'gap_remote_health' if remote else 'gap_environment', {})
             path = self.store.save(run_id, 'environment.json', response)
-            return self.result(run_id, response.get('execution_status'), 'Проверено окружение; лицензия не проверялась',
+            return self.result(run_id, response.get('execution_status'), response.get('message', 'Проверено окружение; лицензия не проверялась'),
                                task=task.to_dict(), artifacts={'environment': str(path)})
         if operation == 'export':
             response = self.call(run_id, 'gap_export', {'model_path': task.model_path})
@@ -140,19 +158,7 @@ class EngineeringAgent:
         prepared = self.call(run_id, tool, arguments)
         if prepared.get('execution_status') != 'SUCCESS':
             return self.result(run_id, prepared.get('execution_status'), prepared.get('message', 'План не подготовлен'), task=task.to_dict())
-        plan = {
-            'schema_version': '1.0', 'run_id': run_id, 'created_at': now(),
-            'task': task.to_dict(), 'inputs': paths,
-            'integration_plan_id': prepared['plan_id'],
-            'integration_plan_sha256': prepared['plan_sha256'],
-            'target_model_path': prepared['target_model_path'],
-            'actions': prepared['summary'],
-            'llm': dict(getattr(self.llm, 'metadata', {})),
-        }
-        sha = self.store.create_plan(plan)
-        self.store.journal(run_id, 'plan_prepared', plan_sha256=sha)
-        return self.result(run_id, 'CONFIRMATION_REQUIRED', 'Прочитай план и подтверди его отдельной локальной командой',
-                           task=task.to_dict(), plan={**plan, 'sha256': sha})
+        return self.save_prepared_plan(run_id, task, paths, prepared)
 
     def review(self, run_id, task, manifest, validation, export=None):
         comparison = None
@@ -201,8 +207,7 @@ class EngineeringAgent:
                 raise ValueError('Explicit confirmation of exact plan hash is required')
             self.check_inputs(plan)
             # Approval is a local human command, never an LLM/MCP tool.
-            from gap_integration.service import GapService
-            service = GapService(self.root)
+            service = self.plan_service(plan)
             native_row, _ = service._load_plan(plan['integration_plan_id'])
             if native_row['plan_sha256'] != plan['integration_plan_sha256']:
                 raise ValueError('Integration plan binding changed')
@@ -233,7 +238,7 @@ class EngineeringAgent:
                                    'Нет подтверждения либо исход предыдущего выполнения требует проверки', llm=plan['llm'])
             response = None
             try:
-                response = self.call(run_id, 'gap_execute', {
+                response = self.call(run_id, 'gap_remote_execute' if plan['task']['operation'] == 'solve' else 'gap_execute', {
                     'plan_id': plan['integration_plan_id'], 'approval_id': receipt['integration_approval_id']})
                 task = AgentTask.parse(plan['task'], self.root)
                 if response.get('execution_status') == 'SUCCESS' and task.operation == 'build':
@@ -260,13 +265,14 @@ class EngineeringAgent:
             row, plan = self.store.load(run_id)
             if row['state'] not in ('RUNNING', 'UNKNOWN'):
                 raise ValueError('Run is not uncertain')
-            from gap_integration.service import GapService
-            service = GapService(self.root)
+            service = self.plan_service(plan)
             native_row, _ = service._load_plan(plan['integration_plan_id'])
             if native_row['state'] in ('RUNNING', 'UNKNOWN'):
                 native = service.acknowledge_unknown(plan['integration_plan_id'], operator, note)
                 if native['execution_status'] != 'SUCCESS':
                     return self.result(run_id, native['execution_status'], native['message'], llm=plan['llm'])
+            elif native_row['state'] == 'APPROVED' and plan['task']['operation'] == 'solve':
+                service.retire_approved(plan['integration_plan_id'], operator, note)
             elif native_row['state'] == 'APPROVED':
                 # A timed-out stdio connection might not have delivered its request yet.
                 # Retire the local plan so a delayed request cannot start a fresh write.
@@ -287,4 +293,29 @@ class EngineeringAgent:
             return self.result(run_id, 'SUCCESS', 'Ручной разбор записан; прежний план не повторяется. Отмена GAP не заявляется', llm=plan['llm'])
         except (OSError, ValueError, KeyError, TypeError):
             return self.result(run_id, 'NOT_READY', 'Нужен неопределённый запуск, имя проверившего и описание фактической проверки GAP')
+
+
+
+    def save_prepared_plan(self, run_id, task, paths, prepared):
+        plan = {
+            'schema_version': '1.0', 'run_id': run_id, 'created_at': now(),
+            'task': task.to_dict(), 'inputs': paths,
+            'integration_plan_id': prepared['plan_id'],
+            'integration_plan_sha256': prepared['plan_sha256'],
+            'target_model_path': prepared['target_model_path'],
+            'actions': prepared['summary'],
+            'llm': dict(getattr(self.llm, 'metadata', {})),
+        }
+        sha = self.store.create_plan(plan)
+        self.store.journal(run_id, 'plan_prepared', plan_sha256=sha)
+        return self.result(run_id, 'CONFIRMATION_REQUIRED', 'Прочитай план и подтверди его отдельной локальной командой',
+                           task=task.to_dict(), plan={**plan, 'sha256': sha})
+
+
+    def plan_service(self, plan):
+        if plan['task']['operation'] == 'solve':
+            from gap_integration.http_service import RemoteGapService
+            return RemoteGapService(self.root)
+        from gap_integration.service import GapService
+        return GapService(self.root)
 

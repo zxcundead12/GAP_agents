@@ -1,0 +1,558 @@
+{
+  "scope": "Educational native natural-flow well equivalents; not field calibrated",
+  "source_case": "outputs/palyanovo_demo_case_v1/demo_case.json",
+  "nodes": {
+    "PAL_WH_K_416": "JOINT",
+    "PAL_WH_K_417": "JOINT",
+    "PAL_WH_K_418": "JOINT",
+    "PAL_WH_K_420": "JOINT",
+    "PAL_WH_R_581": "JOINT",
+    "PAL_WH_R_579": "JOINT",
+    "PAL_WH_R_27": "JOINT",
+    "PAL_V10_1": "VALVE",
+    "PAL_V10_1_in": "JOINT",
+    "PAL_V21": "VALVE",
+    "PAL_V21_in": "JOINT",
+    "PAL_V22_1": "VALVE",
+    "PAL_V22_1_in": "JOINT",
+    "PAL_V16": "VALVE",
+    "PAL_V16_in": "JOINT",
+    "PAL_V16a": "VALVE",
+    "PAL_V16a_out": "JOINT"
+  },
+  "physical_pipes": {
+    "PAL_S01": {
+      "name": "PAL_S01",
+      "from": "PAL_WH_K_416",
+      "to": "PAL_Uz_10",
+      "length_m": 183,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-416 - УЗ№9; распределение подтвердить."
+    },
+    "PAL_S02": {
+      "name": "PAL_S02",
+      "from": "PAL_WH_R_581",
+      "to": "PAL_V10_1_in",
+      "length_m": 300,
+      "outer_diameter_mm": 73,
+      "wall_thickness_mm": 5.5,
+      "inner_diameter_mm": 62.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "НКТ; подпись Р-581 - УЗ№10."
+    },
+    "PAL_S03": {
+      "name": "PAL_S03",
+      "from": "PAL_Uz_10",
+      "to": "PAL_Uz_9",
+      "length_m": 1167,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-416 - УЗ№9; 183 + 1167 = 1350 м."
+    },
+    "PAL_S04": {
+      "name": "PAL_S04",
+      "from": "PAL_WH_K_418",
+      "to": "PAL_Uz_9",
+      "length_m": 256,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 9,
+      "inner_diameter_mm": 96,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-418 - УЗ№7; распределение подтвердить."
+    },
+    "PAL_S05": {
+      "name": "PAL_S05",
+      "from": "PAL_Uz_9",
+      "to": "PAL_V16_in",
+      "length_m": 1874,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 9,
+      "inner_diameter_mm": 96,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-418 - УЗ№7; 256 + 1874 = 2130 м."
+    },
+    "PAL_S06": {
+      "name": "PAL_S06",
+      "from": "PAL_WH_K_417",
+      "to": "PAL_V21_in",
+      "length_m": 709,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-417 - УЗ№7; распределение подтвердить."
+    },
+    "PAL_S07": {
+      "name": "PAL_S07",
+      "from": "PAL_Uz_8",
+      "to": "PAL_Uz_11",
+      "length_m": 2023,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Суммарная трасса К-417 - УЗ№7: 709 + 2023 + 448 = 3180 м."
+    },
+    "PAL_S08a": {
+      "name": "PAL_S08a",
+      "from": "PAL_WH_R_579",
+      "to": "PAL_Uz_11_1",
+      "length_m": 300.0,
+      "outer_diameter_mm": 73,
+      "wall_thickness_mm": 5.5,
+      "inner_diameter_mm": 62.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "assumed_split_of_source_total_350m",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Трасса проходит через УЗ№11.1; 350 м - общая длина, не длина каждого отрезка."
+    },
+    "PAL_S08b": {
+      "name": "PAL_S08b",
+      "from": "PAL_Uz_11_1",
+      "to": "PAL_Uz_11",
+      "length_m": 50.0,
+      "outer_diameter_mm": 73,
+      "wall_thickness_mm": 5.5,
+      "inner_diameter_mm": 62.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "assumed_split_of_source_total_350m",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Трасса проходит через УЗ№11.1; 350 м - общая длина, не длина каждого отрезка."
+    },
+    "PAL_S09": {
+      "name": "PAL_S09",
+      "from": "PAL_Uz_11",
+      "to": "PAL_Uz_7",
+      "length_m": 448,
+      "outer_diameter_mm": 159,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 143,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина по общей подписи К-417 - УЗ№7; распределение подтвердить."
+    },
+    "PAL_S10": {
+      "name": "PAL_S10",
+      "from": "PAL_WH_K_420",
+      "to": "PAL_Uz_7",
+      "length_m": 230,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 98,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Подписи 2007/2022 гг. не считать двумя трубами; состояние уточнить."
+    },
+    "PAL_S11": {
+      "name": "PAL_S11",
+      "from": "PAL_WH_R_27",
+      "to": "PAL_V22_1_in",
+      "length_m": 83,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 98,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Подпись Р-27 - УЗ№31."
+    },
+    "PAL_S12": {
+      "name": "PAL_S12",
+      "from": "PAL_Uz_31",
+      "to": "PAL_Uz_8",
+      "length_m": 500,
+      "outer_diameter_mm": 114,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 98,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Подпись УЗ№31 - УЗ№8."
+    },
+    "PAL_S13": {
+      "name": "PAL_S13",
+      "from": "PAL_V16a_out",
+      "to": "PAL_Uz_6",
+      "length_m": 174,
+      "outer_diameter_mm": 219,
+      "wall_thickness_mm": 8.0,
+      "inner_diameter_mm": 203.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "author_assumption",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина на подписи участка не установлена."
+    },
+    "PAL_S14": {
+      "name": "PAL_S14",
+      "from": "PAL_Uz_6",
+      "to": "PAL_Uz_4",
+      "length_m": 219,
+      "outer_diameter_mm": 219,
+      "wall_thickness_mm": 8.0,
+      "inner_diameter_mm": 203.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "author_assumption",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Толщина на подписи участка не установлена."
+    },
+    "PAL_S15": {
+      "name": "PAL_S15",
+      "from": "PAL_Uz_4",
+      "to": "PAL_Uz_3_in",
+      "length_m": 1707,
+      "outer_diameter_mm": 219,
+      "wall_thickness_mm": 8,
+      "inner_diameter_mm": 203,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "source_caption_pending_review",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Подпись УЗ№4 - УЗ№3; граница на входном порту УЗ№3."
+    },
+    "PAL_S16": {
+      "name": "PAL_S16",
+      "from": "PAL_Uz_30_boundary",
+      "to": "PAL_Uz_8",
+      "length_m": 2100,
+      "outer_diameter_mm": 219,
+      "wall_thickness_mm": 8.0,
+      "inner_diameter_mm": 203.0,
+      "roughness_mm": 0.1,
+      "elevation_change_m": 0.0,
+      "provenance": {
+        "length": "source_caption_pending_review",
+        "outer_diameter": "source_caption_pending_review",
+        "wall_thickness": "author_assumption",
+        "inner_diameter": "derived_OD_minus_2_wall",
+        "roughness": "author_assumption",
+        "elevation": "author_assumption_flat_profile"
+      },
+      "source_note": "Смежный коллектор от УЗ№30; внешний граничный порт, не нулевой источник."
+    }
+  },
+  "pseudo_connectors": [
+    {
+      "name": "PAL_FEED_K_416",
+      "from": "PAL_K_416",
+      "from_type": "WELL",
+      "to": "PAL_WH_K_416",
+      "to_type": "JOINT"
+    },
+    {
+      "name": "PAL_FEED_K_417",
+      "from": "PAL_K_417",
+      "from_type": "WELL",
+      "to": "PAL_WH_K_417",
+      "to_type": "JOINT"
+    },
+    {
+      "name": "PAL_FEED_K_418",
+      "from": "PAL_K_418",
+      "from_type": "WELL",
+      "to": "PAL_WH_K_418",
+      "to_type": "JOINT"
+    },
+    {
+      "name": "PAL_FEED_K_420",
+      "from": "PAL_K_420",
+      "from_type": "WELL",
+      "to": "PAL_WH_K_420",
+      "to_type": "JOINT"
+    },
+    {
+      "name": "PAL_FEED_R_581",
+      "from": "PAL_R_581",
+      "from_type": "WELL",
+      "to": "PAL_WH_R_581",
+      "to_type": "JOINT"
+    },
+    {
+      "name": "PAL_FEED_R_579",
+      "from": "PAL_R_579",
+      "from_type": "WELL",
+      "to": "PAL_WH_R_579",
+      "to_type": "JOINT"
+    },
+    {
+      "name": "PAL_FEED_R_27",
+      "from": "PAL_R_27",
+      "from_type": "WELL",
+      "to": "PAL_WH_R_27",
+      "to_type": "JOINT"
+    }
+  ],
+  "inline_edges": [
+    {
+      "name": "PAL_V10_1_A",
+      "from": "PAL_V10_1_in",
+      "from_type": "JOINT",
+      "to": "PAL_V10_1",
+      "to_type": "VALVE",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V10_1_B",
+      "from": "PAL_V10_1",
+      "from_type": "VALVE",
+      "to": "PAL_Uz_10",
+      "to_type": "JOINT",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V21_A",
+      "from": "PAL_V21_in",
+      "from_type": "JOINT",
+      "to": "PAL_V21",
+      "to_type": "VALVE",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V21_B",
+      "from": "PAL_V21",
+      "from_type": "VALVE",
+      "to": "PAL_Uz_8",
+      "to_type": "JOINT",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V22_1_A",
+      "from": "PAL_V22_1_in",
+      "from_type": "JOINT",
+      "to": "PAL_V22_1",
+      "to_type": "VALVE",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V22_1_B",
+      "from": "PAL_V22_1",
+      "from_type": "VALVE",
+      "to": "PAL_Uz_31",
+      "to_type": "JOINT",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V16_A",
+      "from": "PAL_V16_in",
+      "from_type": "JOINT",
+      "to": "PAL_V16",
+      "to_type": "VALVE",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V16_B",
+      "from": "PAL_V16",
+      "from_type": "VALVE",
+      "to": "PAL_Uz_7",
+      "to_type": "JOINT",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V16a_A",
+      "from": "PAL_Uz_7",
+      "from_type": "JOINT",
+      "to": "PAL_V16a",
+      "to_type": "VALVE",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    },
+    {
+      "name": "PAL_V16a_B",
+      "from": "PAL_V16a",
+      "from_type": "VALVE",
+      "to": "PAL_V16a_out",
+      "to_type": "JOINT",
+      "representation": "inline_valve_end_relation_not_PIPE_object"
+    }
+  ],
+  "valves": [
+    {
+      "id": "V10_1",
+      "label": "№10/1",
+      "pipe": "PAL_S02",
+      "scheme_observed_state": "open",
+      "demo_state": "open",
+      "native_name": "PAL_V10_1",
+      "native_representation": "inline VALVE enabled/disabled; no calibrated K applied"
+    },
+    {
+      "id": "V21",
+      "label": "№21",
+      "pipe": "PAL_S06",
+      "scheme_observed_state": "open",
+      "demo_state": "open",
+      "native_name": "PAL_V21",
+      "native_representation": "inline VALVE enabled/disabled; no calibrated K applied"
+    },
+    {
+      "id": "V22_1",
+      "label": "№22/1",
+      "pipe": "PAL_S11",
+      "scheme_observed_state": "closed",
+      "demo_state": "closed",
+      "native_name": "PAL_V22_1",
+      "native_representation": "inline VALVE enabled/disabled; no calibrated K applied"
+    },
+    {
+      "id": "V16",
+      "label": "№16",
+      "pipe": "PAL_S05",
+      "scheme_observed_state": "closed",
+      "demo_state": "open",
+      "native_name": "PAL_V16",
+      "native_representation": "inline VALVE enabled/disabled; no calibrated K applied"
+    },
+    {
+      "id": "V16a",
+      "label": "№16а",
+      "pipe": "PAL_S13",
+      "scheme_observed_state": "open",
+      "demo_state": "open",
+      "native_name": "PAL_V16a",
+      "native_representation": "inline VALVE enabled/disabled; no calibrated K applied"
+    }
+  ],
+  "outlet": "PAL_OUT_SEP",
+  "pressure_bar_abs": 8.0,
+  "source_assumptions": {
+    "reservoir_pressure_psig": 4000,
+    "reservoir_temperature_F": 158,
+    "PI_STB_day_psi": "0.30 * nominal_liquid_m3_d / 50; source capacity scaling, not calibration",
+    "GOR_Sm3_per_Sm3": 40,
+    "oil_API": 34.970588235294116,
+    "gas_gravity": 0.75,
+    "water_salinity": 0,
+    "VLP_preset": "nat1",
+    "provenance": "author educational assumptions"
+  }
+}

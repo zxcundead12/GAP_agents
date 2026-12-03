@@ -29,17 +29,17 @@ def read_json(path):
 
 
 class RunStore:
-    def __init__(self, root, secret_env_names=None):
+    def __init__(self, root, secret_env_names=None, *, folder='outputs/agent'):
         self.root = Path(root).resolve()
         if isinstance(secret_env_names, str):
             secret_env_names = [secret_env_names]
         if not isinstance(secret_env_names, (list, tuple, set, frozenset)):
             secret_env_names = ()
-        self.secret_env_names = {'GROQ_API_KEY'} | {
+        self.secret_env_names = {'GROQ_API_KEY', 'GAP_LLM_API_KEY', 'GAP_API_TOKEN'} | {
             name for name in (secret_env_names or ())
             if isinstance(name, str) and re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]{0,127}', name)
         }
-        self.folder = workspace_path(self.root, 'outputs/agent')
+        self.folder = workspace_path(self.root, folder)
         self.folder.mkdir(parents=True, exist_ok=True)
         self.db_path = self.folder / 'runs.sqlite3'
         with self.db() as db:

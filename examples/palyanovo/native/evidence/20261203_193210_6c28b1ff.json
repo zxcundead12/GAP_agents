@@ -1,0 +1,412 @@
+{
+  "url": "https://gap-api.example.invalid",
+  "phase": "audit",
+  "execution_mode": "direct_authorized_setup_not_LLM",
+  "model_reset": false,
+  "actions": [
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].PIPE[$].Label"
+      },
+      "submitted_at": "2026-12-03T16:32:13.193905+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "7a7fe46b222ade3187f581c9f257b5da",
+      "response": {
+        "job_id": "7a7fe46b222ade3187f581c9f257b5da",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "|Flowline 1|Flowline 2|Flowline 3|MainPipe||||PAL_S14|PAL_S15|PAL_S12|PAL_S07|PAL_S09|PAL_S08b|PAL_S03|PAL_S16|PAL_OUT_FEED|PAL_S01|PAL_S02|PAL_S04|PAL_S05|PAL_S06|PAL_S08a|PAL_S10|PAL_S11|PAL_S13|PAL_FEED_K_416|PAL_FEED_K_417|PAL_FEED_K_418|PAL_FEED_K_420|PAL_FEED_R_581|PAL_FEED_R_579|PAL_FEED_R_27|"
+        },
+        "created": 1796315533.53678,
+        "updated": 1796315535.0389946
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].PIPE[$].ENDA.Label"
+      },
+      "submitted_at": "2026-12-03T16:32:16.304248+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "2aa5d52829c7acb2670ae2610cc0b7ae",
+      "response": {
+        "job_id": "2aa5d52829c7acb2670ae2610cc0b7ae",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "Well 1|WH1|WH2|WH1|MP2|JSEP|Well 2|MP1|PAL_Uz_6|PAL_Uz_4|PAL_Uz_31|PAL_Uz_8|PAL_Uz_11|PAL_Uz_11_1|PAL_Uz_10|PAL_Uz_30_boundary|PAL_Uz_3_in|PAL_WH_K_416|PAL_WH_R_581|PAL_WH_K_418|PAL_Uz_9|PAL_WH_K_417|PAL_WH_R_579|PAL_WH_K_420|PAL_WH_R_27|PAL_V16a_out|PAL_K_416|PAL_K_417|PAL_K_418|PAL_K_420|PAL_R_581|PAL_R_579|PAL_R_27|"
+        },
+        "created": 1796315536.6698635,
+        "updated": 1796315538.2557776
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].PIPE[$].ENDB.Label"
+      },
+      "submitted_at": "2026-12-03T16:32:19.380059+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "3bab35e1b444a3378f0886b261a9a215",
+      "response": {
+        "job_id": "3bab35e1b444a3378f0886b261a9a215",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "WH1|MP1|MP1|WH2|JSEP|Sep1|WH2|MP2|PAL_Uz_4|PAL_Uz_3_in|PAL_Uz_8|PAL_Uz_11|PAL_Uz_7|PAL_Uz_11|PAL_Uz_9|PAL_Uz_8|PAL_OUT_SEP|PAL_Uz_10|PAL_V10_1_in|PAL_Uz_9|PAL_V16_in|PAL_V21_in|PAL_Uz_11_1|PAL_Uz_7|PAL_V22_1_in|PAL_Uz_6|PAL_WH_K_416|PAL_WH_K_417|PAL_WH_K_418|PAL_WH_K_420|PAL_WH_R_581|PAL_WH_R_579|PAL_WH_R_27|"
+        },
+        "created": 1796315539.66048,
+        "updated": 1796315541.8300428
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].PIPE[$].PseudoPipe"
+      },
+      "submitted_at": "2026-12-03T16:32:22.361390+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "e9b1546adef1c98576359cac5edb7c59",
+      "response": {
+        "job_id": "e9b1546adef1c98576359cac5edb7c59",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "1|0|0|0|0|1|1|0|0|0|0|0|0|0|0|0|1|0|0|0|0|0|0|0|0|0|1|1|1|1|1|1|1|"
+        },
+        "created": 1796315542.6882885,
+        "updated": 1796315544.609527
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].PIPE[$].EmptyPipe"
+      },
+      "submitted_at": "2026-12-03T16:32:25.715784+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "de300f44771263fcb2ebd8780cfbf82a",
+      "response": {
+        "job_id": "de300f44771263fcb2ebd8780cfbf82a",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "1|0|0|0|0|1|1|1|0|0|0|0|0|0|0|0|1|0|0|0|0|0|0|0|0|0|1|1|1|1|1|1|1|"
+        },
+        "created": 1796315546.2983994,
+        "updated": 1796315548.2233038
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].VALVE[$].Label"
+      },
+      "submitted_at": "2026-12-03T16:32:29.035822+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "9b7c5743a0cf50a4e9e835190c7768f0",
+      "response": {
+        "job_id": "9b7c5743a0cf50a4e9e835190c7768f0",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "PAL_V22_1|PAL_V10_1|PAL_V21|PAL_V16|PAL_V16a|"
+        },
+        "created": 1796315549.581255,
+        "updated": 1796315551.7550619
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].VALVE[$].ISDISABLED"
+      },
+      "submitted_at": "2026-12-03T16:32:32.524229+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "0a6558e00d1f71d48ef7807b31908587",
+      "response": {
+        "job_id": "0a6558e00d1f71d48ef7807b31908587",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "1|0|0|0|0|"
+        },
+        "created": 1796315552.7952807,
+        "updated": 1796315554.4551961
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SEP[{PAL_OUT_SEP}].SOLVERPRES[0]"
+      },
+      "submitted_at": "2026-12-03T16:32:35.442750+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "5e1c7f458f8fa0b85422edd11bb0b609",
+      "response": {
+        "job_id": "5e1c7f458f8fa0b85422edd11bb0b609",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "101.334241409"
+        },
+        "created": 1796315555.7484925,
+        "updated": 1796315557.44832
+      }
+    }
+  ],
+  "status": "SUCCESS",
+  "model_metadata": {
+    "app": "GAP",
+    "created": 1795684991.886822
+  },
+  "inventory": [
+    {
+      "Label": "",
+      "ENDA.Label": "Well 1",
+      "ENDB.Label": "WH1",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "Flowline 1",
+      "ENDA.Label": "WH1",
+      "ENDB.Label": "MP1",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "Flowline 2",
+      "ENDA.Label": "WH2",
+      "ENDB.Label": "MP1",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "Flowline 3",
+      "ENDA.Label": "WH1",
+      "ENDB.Label": "WH2",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "MainPipe",
+      "ENDA.Label": "MP2",
+      "ENDB.Label": "JSEP",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "",
+      "ENDA.Label": "JSEP",
+      "ENDB.Label": "Sep1",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "",
+      "ENDA.Label": "Well 2",
+      "ENDB.Label": "WH2",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "",
+      "ENDA.Label": "MP1",
+      "ENDB.Label": "MP2",
+      "PseudoPipe": "0",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_S14",
+      "ENDA.Label": "PAL_Uz_6",
+      "ENDB.Label": "PAL_Uz_4",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S15",
+      "ENDA.Label": "PAL_Uz_4",
+      "ENDB.Label": "PAL_Uz_3_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S12",
+      "ENDA.Label": "PAL_Uz_31",
+      "ENDB.Label": "PAL_Uz_8",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S07",
+      "ENDA.Label": "PAL_Uz_8",
+      "ENDB.Label": "PAL_Uz_11",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S09",
+      "ENDA.Label": "PAL_Uz_11",
+      "ENDB.Label": "PAL_Uz_7",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S08b",
+      "ENDA.Label": "PAL_Uz_11_1",
+      "ENDB.Label": "PAL_Uz_11",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S03",
+      "ENDA.Label": "PAL_Uz_10",
+      "ENDB.Label": "PAL_Uz_9",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S16",
+      "ENDA.Label": "PAL_Uz_30_boundary",
+      "ENDB.Label": "PAL_Uz_8",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_OUT_FEED",
+      "ENDA.Label": "PAL_Uz_3_in",
+      "ENDB.Label": "PAL_OUT_SEP",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_S01",
+      "ENDA.Label": "PAL_WH_K_416",
+      "ENDB.Label": "PAL_Uz_10",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S02",
+      "ENDA.Label": "PAL_WH_R_581",
+      "ENDB.Label": "PAL_V10_1_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S04",
+      "ENDA.Label": "PAL_WH_K_418",
+      "ENDB.Label": "PAL_Uz_9",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S05",
+      "ENDA.Label": "PAL_Uz_9",
+      "ENDB.Label": "PAL_V16_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S06",
+      "ENDA.Label": "PAL_WH_K_417",
+      "ENDB.Label": "PAL_V21_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S08a",
+      "ENDA.Label": "PAL_WH_R_579",
+      "ENDB.Label": "PAL_Uz_11_1",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S10",
+      "ENDA.Label": "PAL_WH_K_420",
+      "ENDB.Label": "PAL_Uz_7",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S11",
+      "ENDA.Label": "PAL_WH_R_27",
+      "ENDB.Label": "PAL_V22_1_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S13",
+      "ENDA.Label": "PAL_V16a_out",
+      "ENDB.Label": "PAL_Uz_6",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_FEED_K_416",
+      "ENDA.Label": "PAL_K_416",
+      "ENDB.Label": "PAL_WH_K_416",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_K_417",
+      "ENDA.Label": "PAL_K_417",
+      "ENDB.Label": "PAL_WH_K_417",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_K_418",
+      "ENDA.Label": "PAL_K_418",
+      "ENDB.Label": "PAL_WH_K_418",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_K_420",
+      "ENDA.Label": "PAL_K_420",
+      "ENDB.Label": "PAL_WH_K_420",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_R_581",
+      "ENDA.Label": "PAL_R_581",
+      "ENDB.Label": "PAL_WH_R_581",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_R_579",
+      "ENDA.Label": "PAL_R_579",
+      "ENDB.Label": "PAL_WH_R_579",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_R_27",
+      "ENDA.Label": "PAL_R_27",
+      "ENDB.Label": "PAL_WH_R_27",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    }
+  ],
+  "valve_disabled_states": {
+    "PAL_V22_1": "1",
+    "PAL_V10_1": "0",
+    "PAL_V21": "0",
+    "PAL_V16": "0",
+    "PAL_V16a": "0"
+  },
+  "outlet_pressure_psig": 101.334241409,
+  "audit_verified": true,
+  "physical_pipes_verified": 17,
+  "valves_verified": 5,
+  "owned_session_closed": {
+    "closed": true
+  }
+}

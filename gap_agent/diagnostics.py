@@ -42,6 +42,7 @@ def doctor(root):
     root = Path(root).resolve()
     run_id = 'run_' + uuid.uuid4().hex
     issues = []
+    remote = os.environ.get('GAP_BACKEND', 'local') == 'http'
     config_path = root / 'data/agent_config.json'
     try:
         settings = read_json(config_path) if config_path.is_file() else {}
@@ -54,9 +55,13 @@ def doctor(root):
     if not os.environ.get('GAP_LLM_MODEL', config.get('model')):
         issues.append({'code': 'LLM_MODEL_MISSING', 'message': 'Не выбрана модель LLM'})
     key_name = config.get('api_key_env', 'GROQ_API_KEY')
-    if not isinstance(key_name, str) or not key_name or not os.environ.get(key_name):
+    if not os.environ.get('GAP_LLM_API_KEY') and (not isinstance(key_name, str) or not key_name or not os.environ.get(key_name)):
         issues.append({'code': 'LLM_KEY_MISSING', 'message': 'Ключ API не задан локально'})
-    for module in ('mcp', 'win32com'):
+    if remote:
+        for name in ('GAP_API_URL', 'GAP_API_TOKEN'):
+            if not os.environ.get(name):
+                issues.append({'code': 'REMOTE_SETTING_MISSING', 'setting': name})
+    for module in (('mcp',) if remote else ('mcp', 'win32com')):
         try:
             available = importlib.util.find_spec(module) is not None
         except (ImportError, ValueError):
@@ -64,7 +69,9 @@ def doctor(root):
         if not available:
             issues.append({'code': 'DEPENDENCY_MISSING', 'module': module})
     manifest_path = root / 'data/candidate_manifest.json'
-    if manifest_path.is_file():
+    if remote:
+        pass  # HTTP solve does not use a production manifest.
+    elif manifest_path.is_file():
         try:
             validation = validate_manifest(read_json(manifest_path), root)
             if not validation['ready_for_transfer']:
@@ -80,15 +87,16 @@ def doctor(root):
         if not entries.get('home') or not Path(entries['home']).is_dir():
             issues.append({'code': 'VENV_RELOCATION_REQUIRED', 'message': 'Окружение ссылается на отсутствующий Python'})
     artifacts = {'runtime': sys.executable}
-    try:
-        executable, recorded_path = _gap_executable(root)
-        if executable is not None:
-            artifacts['gap_executable'] = str(executable)
-        else:
-            issues.append({'code': 'GAP_EXECUTABLE_MISSING' if recorded_path else 'GAP_INSTALLATION_NOT_VERIFIED',
-                           'message': 'Текущий исполняемый файл GAP не найден либо его путь не подтверждён'})
-    except (OSError, ValueError, TypeError, KeyError):
-        issues.append({'code': 'GAP_INSTALLATION_NOT_VERIFIED', 'message': 'Текущая установка GAP не подтверждена'})
+    if not remote:
+        try:
+            executable, recorded_path = _gap_executable(root)
+            if executable is not None:
+                artifacts['gap_executable'] = str(executable)
+            else:
+                issues.append({'code': 'GAP_EXECUTABLE_MISSING' if recorded_path else 'GAP_INSTALLATION_NOT_VERIFIED',
+                               'message': 'Текущий исполняемый файл GAP не найден либо его путь не подтверждён'})
+        except (OSError, ValueError, TypeError, KeyError):
+            issues.append({'code': 'GAP_INSTALLATION_NOT_VERIFIED', 'message': 'Текущая установка GAP не подтверждена'})
     return validate_result({
         'schema_version': '1.0', 'run_id': run_id, 'trace_id': run_id,
         'execution_status': 'NOT_READY' if issues else 'SUCCESS', 'assessment_status': 'NOT_ASSESSED',

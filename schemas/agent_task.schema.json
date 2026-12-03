@@ -14,6 +14,7 @@
         "build",
         "smoke",
         "export",
+        "solve",
         "unsupported"
       ]
     },

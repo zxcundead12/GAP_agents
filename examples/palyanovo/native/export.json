@@ -1,0 +1,834 @@
+{
+  "schema_version": "palyanovo-native-evidence/2.0",
+  "generated_local": "2026-12-03T19:49:48.855617",
+  "native_url": "https://gap-api.example.invalid",
+  "status": "NATIVE_EDUCATIONAL_SOLVE_VERIFIED",
+  "field_calibrated": false,
+  "teacher_approval_claimed": false,
+  "setup_execution": "direct authorized script, not LLM-generated native commands",
+  "source_assumptions": {
+    "reservoir_pressure_psig": 4000,
+    "reservoir_temperature_F": 158,
+    "PI_STB_day_psi": "0.30 * nominal_liquid_m3_d / 50; source capacity scaling, not calibration",
+    "GOR_Sm3_per_Sm3": 40,
+    "oil_API": 34.970588235294116,
+    "gas_gravity": 0.75,
+    "water_salinity": 0,
+    "VLP_preset": "nat1",
+    "provenance": "author educational assumptions"
+  },
+  "physical_pipe_count": 17,
+  "configured_pipe_count": 17,
+  "physical_pipe_geometry": {
+    "PAL_S01": {
+      "native": {
+        "Length": 600.393700787,
+        "ID": 5.62992126,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 182.9999999998776,
+      "ID_mm": 143.000000004,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S02": {
+      "native": {
+        "Length": 984.251968504,
+        "ID": 2.440944882,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 300.0000000000192,
+      "ID_mm": 62.0000000028,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S03": {
+      "native": {
+        "Length": 3828.74015748,
+        "ID": 5.62992126,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 1166.999999999904,
+      "ID_mm": 143.000000004,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S04": {
+      "native": {
+        "Length": 839.895013123,
+        "ID": 3.779527559,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 255.9999999998904,
+      "ID_mm": 95.99999999859999,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S05": {
+      "native": {
+        "Length": 6148.293963255,
+        "ID": 3.779527559,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 1874.000000000124,
+      "ID_mm": 95.99999999859999,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S06": {
+      "native": {
+        "Length": 2326.115485564,
+        "ID": 5.62992126,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 708.9999999999073,
+      "ID_mm": 143.000000004,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S07": {
+      "native": {
+        "Length": 6637.139107612,
+        "ID": 5.62992126,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 2023.0000000001376,
+      "ID_mm": 143.000000004,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S08a": {
+      "native": {
+        "Length": 984.251968504,
+        "ID": 2.440944882,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 300.0000000000192,
+      "ID_mm": 62.0000000028,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S08b": {
+      "native": {
+        "Length": 164.041994751,
+        "ID": 2.440944882,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 50.000000000104805,
+      "ID_mm": 62.0000000028,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S09": {
+      "native": {
+        "Length": 1469.816272966,
+        "ID": 5.62992126,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 448.00000000003683,
+      "ID_mm": 143.000000004,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S10": {
+      "native": {
+        "Length": 754.593175853,
+        "ID": 3.858267717,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 229.99999999999443,
+      "ID_mm": 98.0000000118,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S11": {
+      "native": {
+        "Length": 272.309711286,
+        "ID": 3.858267717,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 82.9999999999728,
+      "ID_mm": 98.0000000118,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S12": {
+      "native": {
+        "Length": 1640.419947507,
+        "ID": 3.858267717,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 500.00000000013364,
+      "ID_mm": 98.0000000118,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S13": {
+      "native": {
+        "Length": 570.866141732,
+        "ID": 7.992125984,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 173.9999999999136,
+      "ID_mm": 202.9999999936,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S14": {
+      "native": {
+        "Length": 718.503937008,
+        "ID": 7.992125984,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 219.0000000000384,
+      "ID_mm": 202.9999999936,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S15": {
+      "native": {
+        "Length": 5600.393700787,
+        "ID": 7.992125984,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 1706.9999999998777,
+      "ID_mm": 202.9999999936,
+      "roughness_mm": 0.10000000319999998
+    },
+    "PAL_S16": {
+      "native": {
+        "Length": 6889.763779528,
+        "ID": 7.992125984,
+        "Roughness": 0.003937008,
+        "TVD": 0.0
+      },
+      "downstream_TVD": 0.0,
+      "length_m": 2100.0000000001346,
+      "ID_mm": 202.9999999936,
+      "roughness_mm": 0.10000000319999998
+    }
+  },
+  "physical_pipe_connections": {
+    "PAL_S01": {
+      "from": "PAL_WH_K_416",
+      "to": "PAL_Uz_10"
+    },
+    "PAL_S02": {
+      "from": "PAL_WH_R_581",
+      "to": "PAL_V10_1_in"
+    },
+    "PAL_S03": {
+      "from": "PAL_Uz_10",
+      "to": "PAL_Uz_9"
+    },
+    "PAL_S04": {
+      "from": "PAL_WH_K_418",
+      "to": "PAL_Uz_9"
+    },
+    "PAL_S05": {
+      "from": "PAL_Uz_9",
+      "to": "PAL_V16_in"
+    },
+    "PAL_S06": {
+      "from": "PAL_WH_K_417",
+      "to": "PAL_V21_in"
+    },
+    "PAL_S07": {
+      "from": "PAL_Uz_8",
+      "to": "PAL_Uz_11"
+    },
+    "PAL_S08a": {
+      "from": "PAL_WH_R_579",
+      "to": "PAL_Uz_11_1"
+    },
+    "PAL_S08b": {
+      "from": "PAL_Uz_11_1",
+      "to": "PAL_Uz_11"
+    },
+    "PAL_S09": {
+      "from": "PAL_Uz_11",
+      "to": "PAL_Uz_7"
+    },
+    "PAL_S10": {
+      "from": "PAL_WH_K_420",
+      "to": "PAL_Uz_7"
+    },
+    "PAL_S11": {
+      "from": "PAL_WH_R_27",
+      "to": "PAL_V22_1_in"
+    },
+    "PAL_S12": {
+      "from": "PAL_Uz_31",
+      "to": "PAL_Uz_8"
+    },
+    "PAL_S13": {
+      "from": "PAL_V16a_out",
+      "to": "PAL_Uz_6"
+    },
+    "PAL_S14": {
+      "from": "PAL_Uz_6",
+      "to": "PAL_Uz_4"
+    },
+    "PAL_S15": {
+      "from": "PAL_Uz_4",
+      "to": "PAL_Uz_3_in"
+    },
+    "PAL_S16": {
+      "from": "PAL_Uz_30_boundary",
+      "to": "PAL_Uz_8"
+    }
+  },
+  "source_IPR_readback": {
+    "PAL_K_416": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 2.4,
+      "GOR": 224.583333333,
+      "WaterCut": 60.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_417": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 3.0,
+      "GOR": 224.583333333,
+      "WaterCut": 50.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_418": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 1.8,
+      "GOR": 224.583333333,
+      "WaterCut": 65.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_420": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 2.1,
+      "GOR": 224.583333333,
+      "WaterCut": 55.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_581": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.3,
+      "GOR": 224.583333333,
+      "WaterCut": 20.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_579": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.36,
+      "GOR": 224.583333333,
+      "WaterCut": 25.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_27": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.24,
+      "GOR": 224.583333333,
+      "WaterCut": 30.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    }
+  },
+  "source_IPR_units": {
+    "ResPres": "psig",
+    "ResTemp": "deg F",
+    "PI": "STB/day/psi",
+    "GOR": "scf/STB",
+    "OilGravity": "API",
+    "WaterCut": "percent"
+  },
+  "valve_disabled_states": {
+    "PAL_V22_1": "1",
+    "PAL_V10_1": "0",
+    "PAL_V21": "0",
+    "PAL_V16": "0",
+    "PAL_V16a": "0"
+  },
+  "valve_endpoints": {
+    "PAL_V10_1": {
+      "EndA": "PAL_V10_1_in",
+      "EndB": "PAL_Uz_10"
+    },
+    "PAL_V21": {
+      "EndA": "PAL_V21_in",
+      "EndB": "PAL_Uz_8"
+    },
+    "PAL_V22_1": {
+      "EndA": "PAL_V22_1_in",
+      "EndB": "PAL_Uz_31"
+    },
+    "PAL_V16": {
+      "EndA": "PAL_V16_in",
+      "EndB": "PAL_Uz_7"
+    },
+    "PAL_V16a": {
+      "EndA": "PAL_Uz_7",
+      "EndB": "PAL_V16a_out"
+    }
+  },
+  "native_PIPE_inventory": [
+    {
+      "Label": "",
+      "ENDA.Label": "Well 1",
+      "ENDB.Label": "WH1",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "Flowline 1",
+      "ENDA.Label": "WH1",
+      "ENDB.Label": "MP1",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "Flowline 2",
+      "ENDA.Label": "WH2",
+      "ENDB.Label": "MP1",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "Flowline 3",
+      "ENDA.Label": "WH1",
+      "ENDB.Label": "WH2",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "MainPipe",
+      "ENDA.Label": "MP2",
+      "ENDB.Label": "JSEP",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "",
+      "ENDA.Label": "JSEP",
+      "ENDB.Label": "Sep1",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "",
+      "ENDA.Label": "Well 2",
+      "ENDB.Label": "WH2",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "",
+      "ENDA.Label": "MP1",
+      "ENDB.Label": "MP2",
+      "PseudoPipe": "0",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_S14",
+      "ENDA.Label": "PAL_Uz_6",
+      "ENDB.Label": "PAL_Uz_4",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S15",
+      "ENDA.Label": "PAL_Uz_4",
+      "ENDB.Label": "PAL_Uz_3_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S12",
+      "ENDA.Label": "PAL_Uz_31",
+      "ENDB.Label": "PAL_Uz_8",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S07",
+      "ENDA.Label": "PAL_Uz_8",
+      "ENDB.Label": "PAL_Uz_11",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S09",
+      "ENDA.Label": "PAL_Uz_11",
+      "ENDB.Label": "PAL_Uz_7",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S08b",
+      "ENDA.Label": "PAL_Uz_11_1",
+      "ENDB.Label": "PAL_Uz_11",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S03",
+      "ENDA.Label": "PAL_Uz_10",
+      "ENDB.Label": "PAL_Uz_9",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S16",
+      "ENDA.Label": "PAL_Uz_30_boundary",
+      "ENDB.Label": "PAL_Uz_8",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_OUT_FEED",
+      "ENDA.Label": "PAL_Uz_3_in",
+      "ENDB.Label": "PAL_OUT_SEP",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_S01",
+      "ENDA.Label": "PAL_WH_K_416",
+      "ENDB.Label": "PAL_Uz_10",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S02",
+      "ENDA.Label": "PAL_WH_R_581",
+      "ENDB.Label": "PAL_V10_1_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S04",
+      "ENDA.Label": "PAL_WH_K_418",
+      "ENDB.Label": "PAL_Uz_9",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S05",
+      "ENDA.Label": "PAL_Uz_9",
+      "ENDB.Label": "PAL_V16_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S06",
+      "ENDA.Label": "PAL_WH_K_417",
+      "ENDB.Label": "PAL_V21_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S08a",
+      "ENDA.Label": "PAL_WH_R_579",
+      "ENDB.Label": "PAL_Uz_11_1",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S10",
+      "ENDA.Label": "PAL_WH_K_420",
+      "ENDB.Label": "PAL_Uz_7",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S11",
+      "ENDA.Label": "PAL_WH_R_27",
+      "ENDB.Label": "PAL_V22_1_in",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_S13",
+      "ENDA.Label": "PAL_V16a_out",
+      "ENDB.Label": "PAL_Uz_6",
+      "PseudoPipe": "0",
+      "EmptyPipe": "0"
+    },
+    {
+      "Label": "PAL_FEED_K_416",
+      "ENDA.Label": "PAL_K_416",
+      "ENDB.Label": "PAL_WH_K_416",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_K_417",
+      "ENDA.Label": "PAL_K_417",
+      "ENDB.Label": "PAL_WH_K_417",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_K_418",
+      "ENDA.Label": "PAL_K_418",
+      "ENDB.Label": "PAL_WH_K_418",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_K_420",
+      "ENDA.Label": "PAL_K_420",
+      "ENDB.Label": "PAL_WH_K_420",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_R_581",
+      "ENDA.Label": "PAL_R_581",
+      "ENDB.Label": "PAL_WH_R_581",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_R_579",
+      "ENDA.Label": "PAL_R_579",
+      "ENDB.Label": "PAL_WH_R_579",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    },
+    {
+      "Label": "PAL_FEED_R_27",
+      "ENDA.Label": "PAL_R_27",
+      "ENDB.Label": "PAL_WH_R_27",
+      "PseudoPipe": "1",
+      "EmptyPipe": "1"
+    }
+  ],
+  "native_solve_status": "SUCCESS",
+  "native_solve_error": null,
+  "native_solve_job_id": "8e2d2df4287725fc0464418de95a5cde",
+  "agent_run_id": "run_89cb74c3dee1433faf3e7e0a276770ff",
+  "source_participation": {
+    "by_source": {
+      "Well 1": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 0
+      },
+      "Well 2": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 0
+      },
+      "PAL_K_416": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 0
+      },
+      "PAL_K_418": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 0
+      },
+      "PAL_K_417": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 0
+      },
+      "PAL_K_420": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 0
+      },
+      "PAL_R_581": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 0
+      },
+      "PAL_R_579": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 0
+      },
+      "PAL_R_27": {
+        "ISDISABLED": 0,
+        "ISMASKED": 0,
+        "MASKFLAG": 48
+      }
+    },
+    "R581_observation": "Included, unmasked, Qoil=Qwat=Qgas=0 at the adopted IPR/VLP inputs; cause not established",
+    "R581_raw_native_diagnostics": [
+      {
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Pres",
+        "value": "233.527998728"
+      },
+      {
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].FBHP",
+        "value": "4000.000000000"
+      },
+      {
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Flags.IsUnstable",
+        "value": "264"
+      },
+      {
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Flags.IsChokedByOptimiser",
+        "value": "264"
+      }
+    ],
+    "flag_interpretation": "Flags.* reads returned 264 rather than documented Boolean values; not decoded or used to assert a cause",
+    "evidence": [
+      "evidence/20261203_194013_7b63d093.json",
+      "evidence/20261203_194125_65a6054c.json"
+    ]
+  },
+  "outlet": "PAL_OUT_SEP",
+  "outlet_pressure_psig": 101.334241409,
+  "outlet_results": {
+    "Qoil": 5678.19911637,
+    "Qwat": 6985.886446003,
+    "Qgas": 1.275228885
+  },
+  "flow_units": {
+    "Qoil": "STB/day",
+    "Qwat": "STB/day",
+    "Qgas": "MMscf/day"
+  },
+  "well_results": {
+    "Well 1": {
+      "Qoil": 7078.52,
+      "Qwat": 1996.51,
+      "Qgas": 4.95496
+    },
+    "Well 2": {
+      "Qoil": 6041.15,
+      "Qwat": 1510.29,
+      "Qgas": 4.22881
+    },
+    "PAL_K_416": {
+      "Qoil": 1128.69,
+      "Qwat": 1693.04,
+      "Qgas": 0.253486
+    },
+    "PAL_K_418": {
+      "Qoil": 750.469,
+      "Qwat": 1393.73,
+      "Qgas": 0.168543
+    },
+    "PAL_K_417": {
+      "Qoil": 2051.29,
+      "Qwat": 2051.29,
+      "Qgas": 0.460686
+    },
+    "PAL_K_420": {
+      "Qoil": 1423.4,
+      "Qwat": 1739.71,
+      "Qgas": 0.319673
+    },
+    "PAL_R_581": {
+      "Qoil": 0.0,
+      "Qwat": 0.0,
+      "Qgas": 0.0
+    },
+    "PAL_R_579": {
+      "Qoil": 324.345,
+      "Qwat": 108.115,
+      "Qgas": 0.0728424
+    },
+    "PAL_R_27": {
+      "Qoil": 0.0,
+      "Qwat": 0.0,
+      "Qgas": 0.0
+    }
+  },
+  "checks": {
+    "geometry": true,
+    "sources": true,
+    "audit": true,
+    "solver_and_balance": true
+  },
+  "evidence": [
+    {
+      "path": "evidence/20261203_190640_3985fd07.json",
+      "phase": "topology",
+      "status": "STOPPED",
+      "sha256": "b71b2d21895139f3f986b1a8b50a986129a5d979f4b41d4fa393817553f92dcb",
+      "original_sha256": "420f009ea3dd2af9c27574d58466c3494ce0557a7d8bf81630fbd26bdbe9f923"
+    },
+    {
+      "path": "evidence/20261203_191221_c4772f92.json",
+      "phase": "topology",
+      "status": "SUCCESS",
+      "sha256": "35d30277b8b67b5110e892a23143c59e48dcf88de77470ea0cad6d859ea4f315",
+      "original_sha256": "b7c47b6afc09e527d7ac5e2b711eb57507ee5b1ede250054c909304308c71027"
+    },
+    {
+      "path": "evidence/20261203_191427_53b1b897.json",
+      "phase": "geometry",
+      "status": "SUCCESS",
+      "sha256": "ac93549785ea07b43427ef74276dbc22d43fdaf669d0535a0963bbcf94528425",
+      "original_sha256": "3f864b934ef12cde570bd70055d4c6825477f273961d7c938599af1685440349"
+    },
+    {
+      "path": "evidence/20261203_192307_c73c847b.json",
+      "phase": "sources",
+      "status": "STOPPED",
+      "sha256": "f7260bed4ad3f021721204e521a035aabebaead3bbc10b01f9192b4aec9c20f3",
+      "original_sha256": "026191b9086581f278c1c5199a9d17d517d364ff807378839ab7361311593824"
+    },
+    {
+      "path": "evidence/20261203_192900_ff44f832.json",
+      "phase": "sources",
+      "status": "SUCCESS",
+      "sha256": "c438a9ac8f32d8ab6f72d0e00c3b032793c209097fc10487ddc874cad834ee7c",
+      "original_sha256": "245f0c586e0f06ed0c6c36aebee98b2a3218972a9af8f603c1a1b650e7a4e890"
+    },
+    {
+      "path": "evidence/20261203_193210_6c28b1ff.json",
+      "phase": "audit",
+      "status": "SUCCESS",
+      "sha256": "1c104b016912e9e5f82b25e8a6e69c0dc8bde2ed0ef819ed456fdc8728fbb8b9",
+      "original_sha256": "830aaa023f8796e83c488b14c62f4f71b3f4afa99c1344c6d453668f3dd9c498"
+    },
+    {
+      "path": "evidence/20261203_193649_00d2f2d7.json",
+      "phase": "solve",
+      "status": "SUCCESS",
+      "sha256": "d2173f291be820aa31a13b63f74ebad1ec581e510728dc2749d1eb3aa303038d",
+      "original_sha256": "b272d040cc198aa7d560d2fb8a1c78e4fa57de80a70b48ac4beb356923346052"
+    }
+  ],
+  "publication_note": "Recorded native results, not a simulator. Live host and machine paths replaced; hashes refer to published sanitized records. Original hashes are retained separately."
+}

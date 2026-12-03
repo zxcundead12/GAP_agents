@@ -1,0 +1,638 @@
+{
+  "url": "https://gap-api.example.invalid",
+  "phase": "sources",
+  "execution_mode": "direct_authorized_setup_not_LLM",
+  "model_reset": false,
+  "actions": [
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].Label"
+      },
+      "submitted_at": "2026-12-03T16:29:02.719349+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "df303a2b552a8c98b7eca75eb9f7c855",
+      "response": {
+        "job_id": "df303a2b552a8c98b7eca75eb9f7c855",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "Well 1|Well 2|PAL_K_416|PAL_K_418|PAL_K_417|PAL_K_420|PAL_R_581|PAL_R_579|PAL_R_27|"
+        },
+        "created": 1796315343.0290048,
+        "updated": 1796315344.1200187
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].ResPres"
+      },
+      "submitted_at": "2026-12-03T16:29:05.797612+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "c552f9dbadc969f02765ff551353f480",
+      "response": {
+        "job_id": "c552f9dbadc969f02765ff551353f480",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "4600|4600|4000|4000|4000|4000|4000|4000|4000|"
+        },
+        "created": 1796315346.1631584,
+        "updated": 1796315347.889911
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].ResTemp"
+      },
+      "submitted_at": "2026-12-03T16:29:09.174143+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "401cd14fd2bc6c97ba7d4cc87a900e30",
+      "response": {
+        "job_id": "401cd14fd2bc6c97ba7d4cc87a900e30",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "250|250|158|158|158|158|158|158|158|"
+        },
+        "created": 1796315349.581571,
+        "updated": 1796315351.7962594
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].PI"
+      },
+      "submitted_at": "2026-12-03T16:29:12.514361+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "69161743413edcd50fea402ccd2b16e0",
+      "response": {
+        "job_id": "69161743413edcd50fea402ccd2b16e0",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "12.3|8.3|2.4|1.8|3|2.1|0.3|0.36|0.24|"
+        },
+        "created": 1796315352.8379624,
+        "updated": 1796315354.6580582
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].GOR"
+      },
+      "submitted_at": "2026-12-03T16:29:15.673320+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "675a925c78e4f5111a256c83f4125223",
+      "response": {
+        "job_id": "675a925c78e4f5111a256c83f4125223",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "700|700|224.583|224.583|224.583|224.583|224.583|224.583|224.583|"
+        },
+        "created": 1796315355.993796,
+        "updated": 1796315357.697426
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_K_416}].IPR[0].GOR"
+      },
+      "submitted_at": "2026-12-03T16:29:18.822482+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "da044af2411291051fb8b1bf46c00442",
+      "response": {
+        "job_id": "da044af2411291051fb8b1bf46c00442",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "224.583333333"
+        },
+        "created": 1796315359.1112268,
+        "updated": 1796315361.1166549
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_K_417}].IPR[0].GOR"
+      },
+      "submitted_at": "2026-12-03T16:29:21.847302+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "5fde8ee69553673109122a3f6ed630b7",
+      "response": {
+        "job_id": "5fde8ee69553673109122a3f6ed630b7",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "224.583333333"
+        },
+        "created": 1796315362.1938667,
+        "updated": 1796315363.9297147
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_K_418}].IPR[0].GOR"
+      },
+      "submitted_at": "2026-12-03T16:29:24.967847+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "061e975076a4bd54f6f17ab5356b1bdb",
+      "response": {
+        "job_id": "061e975076a4bd54f6f17ab5356b1bdb",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "224.583333333"
+        },
+        "created": 1796315365.3515825,
+        "updated": 1796315367.0630426
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_K_420}].IPR[0].GOR"
+      },
+      "submitted_at": "2026-12-03T16:29:28.196161+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "7f129f451144945fa61dcebd71684df8",
+      "response": {
+        "job_id": "7f129f451144945fa61dcebd71684df8",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "224.583333333"
+        },
+        "created": 1796315368.5097282,
+        "updated": 1796315370.1660151
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].IPR[0].GOR"
+      },
+      "submitted_at": "2026-12-03T16:29:31.356512+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "685692c767cdf3d2b6bb38f4d37a78b5",
+      "response": {
+        "job_id": "685692c767cdf3d2b6bb38f4d37a78b5",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "224.583333333"
+        },
+        "created": 1796315371.7764716,
+        "updated": 1796315373.7272298
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_579}].IPR[0].GOR"
+      },
+      "submitted_at": "2026-12-03T16:29:34.629169+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "7c820eb4a538e7770e5f93e793e871f9",
+      "response": {
+        "job_id": "7c820eb4a538e7770e5f93e793e871f9",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "224.583333333"
+        },
+        "created": 1796315375.1276083,
+        "updated": 1796315376.7974606
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_27}].IPR[0].GOR"
+      },
+      "submitted_at": "2026-12-03T16:29:37.941239+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "9ed79b8100f95731ac5587a744bad3ac",
+      "response": {
+        "job_id": "9ed79b8100f95731ac5587a744bad3ac",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "224.583333333"
+        },
+        "created": 1796315378.2759912,
+        "updated": 1796315379.828823
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].WaterCut"
+      },
+      "submitted_at": "2026-12-03T16:29:41.034735+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "dc7dd971128b12f03e32d213a47b78a3",
+      "response": {
+        "job_id": "dc7dd971128b12f03e32d213a47b78a3",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "22|20|60|65|50|55|20|25|30|"
+        },
+        "created": 1796315381.3510284,
+        "updated": 1796315383.0676177
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].OilGravity"
+      },
+      "submitted_at": "2026-12-03T16:29:44.183751+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "1d1ffa1cf78a91845a4768d5e4ee3d1e",
+      "response": {
+        "job_id": "1d1ffa1cf78a91845a4768d5e4ee3d1e",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "35|35|34.9706|34.9706|34.9706|34.9706|34.9706|34.9706|34.9706|"
+        },
+        "created": 1796315384.5040998,
+        "updated": 1796315386.0223494
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_K_416}].IPR[0].OilGravity"
+      },
+      "submitted_at": "2026-12-03T16:29:47.268108+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "0c6b7c04caaee920ba55fd26830488be",
+      "response": {
+        "job_id": "0c6b7c04caaee920ba55fd26830488be",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "34.970588235"
+        },
+        "created": 1796315387.6151173,
+        "updated": 1796315389.5599065
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_K_417}].IPR[0].OilGravity"
+      },
+      "submitted_at": "2026-12-03T16:29:50.328270+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "0abbd432697211bd9df0012688e598ac",
+      "response": {
+        "job_id": "0abbd432697211bd9df0012688e598ac",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "34.970588235"
+        },
+        "created": 1796315390.6871574,
+        "updated": 1796315392.4095266
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_K_418}].IPR[0].OilGravity"
+      },
+      "submitted_at": "2026-12-03T16:29:53.525836+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "72248e0792bac96c16fd90ac386d806d",
+      "response": {
+        "job_id": "72248e0792bac96c16fd90ac386d806d",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "34.970588235"
+        },
+        "created": 1796315393.8382702,
+        "updated": 1796315395.690057
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_K_420}].IPR[0].OilGravity"
+      },
+      "submitted_at": "2026-12-03T16:29:56.954995+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "eedd6e0a15a255c69bb478910aa2c281",
+      "response": {
+        "job_id": "eedd6e0a15a255c69bb478910aa2c281",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "34.970588235"
+        },
+        "created": 1796315397.410519,
+        "updated": 1796315400.0913565
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].IPR[0].OilGravity"
+      },
+      "submitted_at": "2026-12-03T16:30:00.560357+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "8518101e293721f1b699b182d1126ee7",
+      "response": {
+        "job_id": "8518101e293721f1b699b182d1126ee7",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "34.970588235"
+        },
+        "created": 1796315400.958056,
+        "updated": 1796315403.315015
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_579}].IPR[0].OilGravity"
+      },
+      "submitted_at": "2026-12-03T16:30:03.940723+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "6439825dcc7fecfb63adf82e897b6e00",
+      "response": {
+        "job_id": "6439825dcc7fecfb63adf82e897b6e00",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "34.970588235"
+        },
+        "created": 1796315404.2689486,
+        "updated": 1796315405.9605963
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_27}].IPR[0].OilGravity"
+      },
+      "submitted_at": "2026-12-03T16:30:07.144220+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "7ec33d2761e6be316a82675f6fab5cc3",
+      "response": {
+        "job_id": "7ec33d2761e6be316a82675f6fab5cc3",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "34.970588235"
+        },
+        "created": 1796315407.6019387,
+        "updated": 1796315409.1002235
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].GasGravity"
+      },
+      "submitted_at": "2026-12-03T16:30:10.302895+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "fd5f26df8346f867c4aa355deed12d3a",
+      "response": {
+        "job_id": "fd5f26df8346f867c4aa355deed12d3a",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "0.7|0.7|0.75|0.75|0.75|0.75|0.75|0.75|0.75|"
+        },
+        "created": 1796315410.7197692,
+        "updated": 1796315412.250478
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].WaterSalinity"
+      },
+      "submitted_at": "2026-12-03T16:30:13.656264+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "a9b16c5331dc1ae7a5cacc557f64abf8",
+      "response": {
+        "job_id": "a9b16c5331dc1ae7a5cacc557f64abf8",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "150000|150000|0|0|0|0|0|0|0|"
+        },
+        "created": 1796315414.1464803,
+        "updated": 1796315416.6433995
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].IPR[0].ISLAYERVALID"
+      },
+      "submitted_at": "2026-12-03T16:30:17.351283+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "85807815cda6cc6f4f200d2131cb458f",
+      "response": {
+        "job_id": "85807815cda6cc6f4f200d2131cb458f",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "1|1|1|1|1|1|1|1|1|"
+        },
+        "created": 1796315417.6952305,
+        "updated": 1796315419.4639661
+      }
+    }
+  ],
+  "status": "SUCCESS",
+  "model_metadata": {
+    "app": "GAP",
+    "created": 1795684991.886822
+  },
+  "verification_only": true,
+  "configuration_journal": "<workspace>\\outputs\\palyanovo_native_v2\\20261203_192307_c73c847b.json",
+  "units": {
+    "ResPres": "psig",
+    "ResTemp": "deg F",
+    "PI": "STB/day/psi",
+    "GOR": "scf/STB",
+    "OilGravity": "API",
+    "WaterCut": "percent"
+  },
+  "source_inputs": {
+    "PAL_K_416": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 2.4,
+      "GOR": 224.58333333333366,
+      "WaterCut": 60,
+      "OilGravity": 34.970588235294116,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_417": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 3.0,
+      "GOR": 224.58333333333366,
+      "WaterCut": 50,
+      "OilGravity": 34.970588235294116,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_418": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 1.8,
+      "GOR": 224.58333333333366,
+      "WaterCut": 65,
+      "OilGravity": 34.970588235294116,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_420": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 2.1,
+      "GOR": 224.58333333333366,
+      "WaterCut": 55,
+      "OilGravity": 34.970588235294116,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_581": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.3,
+      "GOR": 224.58333333333366,
+      "WaterCut": 20,
+      "OilGravity": 34.970588235294116,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_579": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.36,
+      "GOR": 224.58333333333366,
+      "WaterCut": 25,
+      "OilGravity": 34.970588235294116,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_27": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.24,
+      "GOR": 224.58333333333366,
+      "WaterCut": 30,
+      "OilGravity": 34.970588235294116,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    }
+  },
+  "source_inputs_actual": {
+    "PAL_K_416": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 2.4,
+      "GOR": 224.583333333,
+      "WaterCut": 60.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_417": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 3.0,
+      "GOR": 224.583333333,
+      "WaterCut": 50.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_418": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 1.8,
+      "GOR": 224.583333333,
+      "WaterCut": 65.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_K_420": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 2.1,
+      "GOR": 224.583333333,
+      "WaterCut": 55.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_581": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.3,
+      "GOR": 224.583333333,
+      "WaterCut": 20.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_579": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.36,
+      "GOR": 224.583333333,
+      "WaterCut": 25.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    },
+    "PAL_R_27": {
+      "ResPres": 4000.0,
+      "ResTemp": 158.0,
+      "PI": 0.24,
+      "GOR": 224.583333333,
+      "WaterCut": 30.0,
+      "OilGravity": 34.970588235,
+      "GasGravity": 0.75,
+      "WaterSalinity": 0.0
+    }
+  },
+  "layer_validity": {
+    "Well 1": "1",
+    "Well 2": "1",
+    "PAL_K_416": "1",
+    "PAL_K_418": "1",
+    "PAL_K_417": "1",
+    "PAL_K_420": "1",
+    "PAL_R_581": "1",
+    "PAL_R_579": "1",
+    "PAL_R_27": "1"
+  },
+  "sources_verified": true,
+  "owned_session_closed": {
+    "closed": true
+  }
+}

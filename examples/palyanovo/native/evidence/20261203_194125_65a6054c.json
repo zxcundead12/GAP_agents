@@ -1,0 +1,87 @@
+{
+  "url": "https://gap-api.example.invalid",
+  "user_authorized_setup_attempt": true,
+  "phase": "inspect_r581_solver",
+  "actions": [
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Pres"
+      },
+      "submitted_at": "2026-12-03T16:41:26.799174+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "f2c9619ae354f64dd64e160420e4f6d4",
+      "response": {
+        "job_id": "f2c9619ae354f64dd64e160420e4f6d4",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "233.527998728"
+        },
+        "created": 1796316087.1436815,
+        "updated": 1796316088.4218369
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].FBHP"
+      },
+      "submitted_at": "2026-12-03T16:41:29.731813+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "49ac3bf2166ebbfe5b70ad6b654e3196",
+      "response": {
+        "job_id": "49ac3bf2166ebbfe5b70ad6b654e3196",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "4000.000000000"
+        },
+        "created": 1796316090.0214155,
+        "updated": 1796316091.5703056
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Flags.IsUnstable"
+      },
+      "submitted_at": "2026-12-03T16:41:32.787750+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "1f4addd6c4cae521b2787e8a0f53e51a",
+      "response": {
+        "job_id": "1f4addd6c4cae521b2787e8a0f53e51a",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "264"
+        },
+        "created": 1796316093.1698215,
+        "updated": 1796316094.851244
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[{PAL_R_581}].SOLVERRESULTS[0].Flags.IsChokedByOptimiser"
+      },
+      "submitted_at": "2026-12-03T16:41:35.578489+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "1ece2c16fc590b9626e61ef9487f4c9e",
+      "response": {
+        "job_id": "1ece2c16fc590b9626e61ef9487f4c9e",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "264"
+        },
+        "created": 1796316095.921179,
+        "updated": 1796316097.6368568
+      }
+    }
+  ],
+  "scope": "Read-only diagnosis of the zero-rate included R581 equivalent; no tuning or repeat solve.",
+  "owned_session_closed": {
+    "closed": true
+  }
+}

@@ -30,7 +30,17 @@ def main(argv=None):
     acknowledge.add_argument('--note', required=True)
     commands.add_parser('chat', help='Интерактивный запуск с просмотром и подтверждением плана')
     commands.add_parser('doctor', help='Диагностика файлов и настроек без LLM и без GAP')
+    configure = commands.add_parser('configure', help='Настроить LLM и HTTP GAP в локальном .env')
+    configure.add_argument('--show-secrets', action='store_true', help='Показывать ввод ключа и токена в консоли')
     args = parser.parse_args(argv)
+    from .settings import configure as configure_settings, load_env
+    try:
+        load_env(args.workspace)
+        if args.command == 'configure':
+            return configure_settings(args.workspace, args.show_secrets)
+    except (ValueError, OSError, EOFError) as exc:
+        print('Не удалось прочитать или сохранить настройки. Проверьте формат .env и введённые адреса.')
+        return 2
     if args.command == 'doctor':
         from .diagnostics import doctor
         return display(doctor(args.workspace))
@@ -55,17 +65,23 @@ def main(argv=None):
             display(result)
             if result['execution_status'] == 'CONFIRMATION_REQUIRED':
                 plan = result['plan']
-                print('\nЦелевая копия:', plan['target_model_path'])
+                print('\nЦелевая модель:', plan['target_model_path'])
                 print('Действия:', json.dumps(plan['actions'], ensure_ascii=False))
                 token = 'ПОДТВЕРЖДАЮ ' + plan['sha256'][:12]
-                if input('Для записи введи «' + token + '», иначе Enter: ').strip() != token:
+                if input('Для выполнения введи «' + token + '», иначе Enter: ').strip() != token:
                     print('План не подтверждён; запись не выполнялась.')
                     continue
                 operator = input('Имя подтвердившего: ').strip()
                 approved = agent.approve(result['run_id'], operator, plan['sha256'])
                 display(approved)
                 if approved['execution_status'] == 'SUCCESS':
-                    display(agent.execute(result['run_id']))
+                    executed = agent.execute(result['run_id'])
+                    display(executed)
+                    if executed['execution_status'] == 'SUCCESS' and executed['artifacts'].get('integration_result'):
+                        evidence = read_json(executed['artifacts']['integration_result'])
+                        if 'qoil' in evidence:
+                            print('Qoil =', json.dumps(evidence['qoil'], ensure_ascii=False))
+                            print('Единицы определяются настройками модели GAP.')
         except (KeyboardInterrupt, EOFError):
             print('\nВыход. Неопределённый исход GAP не считается отменой операции.')
             return 0

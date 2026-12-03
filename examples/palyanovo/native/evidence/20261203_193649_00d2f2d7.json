@@ -1,0 +1,322 @@
+{
+  "url": "https://gap-api.example.invalid",
+  "phase": "solve",
+  "execution_mode": "direct_authorized_setup_not_LLM",
+  "model_reset": false,
+  "actions": [
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SolverStatus"
+      },
+      "submitted_at": "2026-12-03T16:36:52.607033+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "365e43ec2469867a071fa2f297fcd184",
+      "response": {
+        "job_id": "365e43ec2469867a071fa2f297fcd184",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "0"
+        },
+        "created": 1796315812.892406,
+        "updated": 1796315813.9524362
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SolverStatusText"
+      },
+      "submitted_at": "2026-12-03T16:36:55.567771+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "198671132eda6e2766b3b5a5fbe9919b",
+      "response": {
+        "job_id": "198671132eda6e2766b3b5a5fbe9919b",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": ""
+        },
+        "created": 1796315815.747562,
+        "updated": 1796315817.2747579
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].Label"
+      },
+      "submitted_at": "2026-12-03T16:36:58.099326+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "ddb6e4f553ccbed70a9663c5f0f8774b",
+      "response": {
+        "job_id": "ddb6e4f553ccbed70a9663c5f0f8774b",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "Well 1|Well 2|PAL_K_416|PAL_K_418|PAL_K_417|PAL_K_420|PAL_R_581|PAL_R_579|PAL_R_27|"
+        },
+        "created": 1796315818.2362416,
+        "updated": 1796315819.956073
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].SOLVERRESULTS[0].Qoil"
+      },
+      "submitted_at": "2026-12-03T16:37:00.607793+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "8ecb3698ec5b16b63500a4354d7d1ebd",
+      "response": {
+        "job_id": "8ecb3698ec5b16b63500a4354d7d1ebd",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "7078.52|6041.15|1128.69|750.469|2051.29|1423.4|0|324.345|0|"
+        },
+        "created": 1796315820.7732105,
+        "updated": 1796315822.3565228
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].SOLVERRESULTS[0].Qwat"
+      },
+      "submitted_at": "2026-12-03T16:37:03.002066+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "a240d476cd7be79a91fb518f0a28b9e6",
+      "response": {
+        "job_id": "a240d476cd7be79a91fb518f0a28b9e6",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "1996.51|1510.29|1693.04|1393.73|2051.29|1739.71|0|108.115|0|"
+        },
+        "created": 1796315823.1466308,
+        "updated": 1796315824.650222
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].SOLVERRESULTS[0].Qgas"
+      },
+      "submitted_at": "2026-12-03T16:37:05.317754+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "21ca9519e9ecf910597e56180a64d6fe",
+      "response": {
+        "job_id": "21ca9519e9ecf910597e56180a64d6fe",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "4.95496|4.22881|0.253486|0.168543|0.460686|0.319673|0|0.0728424|0|"
+        },
+        "created": 1796315825.440087,
+        "updated": 1796315826.924741
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SEP[{PAL_OUT_SEP}].SOLVERRESULTS[0].Qoil"
+      },
+      "submitted_at": "2026-12-03T16:37:07.739800+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "7782261b8f74bb75bcaf623d2e8d5e82",
+      "response": {
+        "job_id": "7782261b8f74bb75bcaf623d2e8d5e82",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "5678.199116370"
+        },
+        "created": 1796315827.8678367,
+        "updated": 1796315829.5646331
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SEP[{PAL_OUT_SEP}].SOLVERRESULTS[0].Qoil.UNITNAME"
+      },
+      "submitted_at": "2026-12-03T16:37:10.093972+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "e587078b530dccbdbdbadfb0fecf6ee8",
+      "response": {
+        "job_id": "e587078b530dccbdbdbadfb0fecf6ee8",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "STB/day"
+        },
+        "created": 1796315830.2348063,
+        "updated": 1796315831.7331512
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SEP[{PAL_OUT_SEP}].SOLVERRESULTS[0].Qwat"
+      },
+      "submitted_at": "2026-12-03T16:37:12.491168+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "8487c116d7aa0379ac6bca6f3c9a0b8b",
+      "response": {
+        "job_id": "8487c116d7aa0379ac6bca6f3c9a0b8b",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "6985.886446003"
+        },
+        "created": 1796315832.6889167,
+        "updated": 1796315834.1728728
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SEP[{PAL_OUT_SEP}].SOLVERRESULTS[0].Qwat.UNITNAME"
+      },
+      "submitted_at": "2026-12-03T16:37:14.943972+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "bf819c97fa386b158c7afbbb88b647f2",
+      "response": {
+        "job_id": "bf819c97fa386b158c7afbbb88b647f2",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "STB/day"
+        },
+        "created": 1796315835.1360362,
+        "updated": 1796315836.453114
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SEP[{PAL_OUT_SEP}].SOLVERRESULTS[0].Qgas"
+      },
+      "submitted_at": "2026-12-03T16:37:17.696177+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "8d87cd25c63b2730d0adbf42b538e7bc",
+      "response": {
+        "job_id": "8d87cd25c63b2730d0adbf42b538e7bc",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "1.275228885"
+        },
+        "created": 1796315837.8735368,
+        "updated": 1796315839.6066084
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].SEP[{PAL_OUT_SEP}].SOLVERRESULTS[0].Qgas.UNITNAME"
+      },
+      "submitted_at": "2026-12-03T16:37:20.670960+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "050ca7797941c13187caa1ce9ac2f85d",
+      "response": {
+        "job_id": "050ca7797941c13187caa1ce9ac2f85d",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "MMscf/day"
+        },
+        "created": 1796315840.7875056,
+        "updated": 1796315842.478614
+      }
+    }
+  ],
+  "status": "SUCCESS",
+  "agent_solve_job_id": "8e2d2df4287725fc0464418de95a5cde",
+  "agent_run_id": "run_89cb74c3dee1433faf3e7e0a276770ff",
+  "native_solve_submitted_by_this_script": false,
+  "model_metadata": {
+    "app": "GAP",
+    "created": 1795684991.886822
+  },
+  "agent_native_job_readback": {
+    "job_id": "8e2d2df4287725fc0464418de95a5cde",
+    "app": "GAP",
+    "status": "done",
+    "result": {
+      "command_id": "solve_network",
+      "completed": true
+    },
+    "created": 1796315677.8619294,
+    "updated": 1796315681.0070899
+  },
+  "solve_ack": {
+    "command_id": "solve_network",
+    "completed": true
+  },
+  "SolverStatus": "0",
+  "SolverStatusText": "",
+  "well_results": {
+    "Well 1": {
+      "Qoil": 7078.52,
+      "Qwat": 1996.51,
+      "Qgas": 4.95496
+    },
+    "Well 2": {
+      "Qoil": 6041.15,
+      "Qwat": 1510.29,
+      "Qgas": 4.22881
+    },
+    "PAL_K_416": {
+      "Qoil": 1128.69,
+      "Qwat": 1693.04,
+      "Qgas": 0.253486
+    },
+    "PAL_K_418": {
+      "Qoil": 750.469,
+      "Qwat": 1393.73,
+      "Qgas": 0.168543
+    },
+    "PAL_K_417": {
+      "Qoil": 2051.29,
+      "Qwat": 2051.29,
+      "Qgas": 0.460686
+    },
+    "PAL_K_420": {
+      "Qoil": 1423.4,
+      "Qwat": 1739.71,
+      "Qgas": 0.319673
+    },
+    "PAL_R_581": {
+      "Qoil": 0.0,
+      "Qwat": 0.0,
+      "Qgas": 0.0
+    },
+    "PAL_R_579": {
+      "Qoil": 324.345,
+      "Qwat": 108.115,
+      "Qgas": 0.0728424
+    },
+    "PAL_R_27": {
+      "Qoil": 0.0,
+      "Qwat": 0.0,
+      "Qgas": 0.0
+    }
+  },
+  "outlet_results": {
+    "Qoil": 5678.19911637,
+    "Qwat": 6985.886446003,
+    "Qgas": 1.275228885
+  },
+  "result_units": {
+    "Qoil": "STB/day",
+    "Qwat": "STB/day",
+    "Qgas": "MMscf/day"
+  },
+  "engineering_checks": "PAL source sums match selected SEP; closed R27 branch zero; positive PAL oil",
+  "owned_session_closed": {
+    "closed": true
+  }
+}

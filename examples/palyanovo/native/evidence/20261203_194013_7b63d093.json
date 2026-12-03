@@ -1,0 +1,87 @@
+{
+  "url": "https://gap-api.example.invalid",
+  "user_authorized_setup_attempt": true,
+  "phase": "inspect_source_activation",
+  "actions": [
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].Label"
+      },
+      "submitted_at": "2026-12-03T16:40:13.766393+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "74fe1ff9c99c237be549f65b03fabc73",
+      "response": {
+        "job_id": "74fe1ff9c99c237be549f65b03fabc73",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "Well 1|Well 2|PAL_K_416|PAL_K_418|PAL_K_417|PAL_K_420|PAL_R_581|PAL_R_579|PAL_R_27|"
+        },
+        "created": 1796316013.9403708,
+        "updated": 1796316015.4216266
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].ISDISABLED"
+      },
+      "submitted_at": "2026-12-03T16:40:16.203485+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "51510fac5c67e3723111bc17dde86f3f",
+      "response": {
+        "job_id": "51510fac5c67e3723111bc17dde86f3f",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "0|0|0|0|0|0|0|0|0|"
+        },
+        "created": 1796316016.3366787,
+        "updated": 1796316018.0574887
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].ISMASKED"
+      },
+      "submitted_at": "2026-12-03T16:40:18.748389+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "d063a87ebb7c67cfc9fb29e1a38952e6",
+      "response": {
+        "job_id": "d063a87ebb7c67cfc9fb29e1a38952e6",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "0|0|0|0|0|0|0|0|0|"
+        },
+        "created": 1796316018.9505382,
+        "updated": 1796316020.5592995
+      }
+    },
+    {
+      "request": {
+        "op": "get",
+        "tag": "GAP.MOD[0].WELL[$].MASKFLAG"
+      },
+      "submitted_at": "2026-12-03T16:40:21.295929+00:00",
+      "delivery": "COMPLETED",
+      "job_id": "1205d1adc954f805e535f12af8b5e14a",
+      "response": {
+        "job_id": "1205d1adc954f805e535f12af8b5e14a",
+        "app": "GAP",
+        "status": "done",
+        "result": {
+          "value": "0|0|0|0|0|0|0|0|48|"
+        },
+        "created": 1796316021.6163461,
+        "updated": 1796316023.2791874
+      }
+    }
+  ],
+  "scope": "Read-only explanation of source participation after successful confirmed solve.",
+  "owned_session_closed": {
+    "closed": true
+  }
+}
